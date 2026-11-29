@@ -1,14 +1,14 @@
 {
-  "totalSolved": 193,
+  "totalSolved": 194,
   "currentStreak": 10,
   "maxStreak": 13,
   "lastSyncDate": "2026-11-29",
-  "todayCount": 5,
+  "todayCount": 6,
   "difficultyCounts": {
     "easy": 33,
     "medium": 16,
     "hard": 1,
-    "basic": 143
+    "basic": 144
   },
   "syncedProblems": {
     "LeetCode_Count_the_Digits_That_Divide_a_Number": true,
@@ -203,7 +203,8 @@
     "Codeforces_368B_-_Sereja_and_Suffixes": true,
     "Codeforces_270A_-_Fancy_Fence": true,
     "Codeforces_1490C_-_Sum_of_Cubes": true,
-    "Codeforces_A_-_Row_GCD": true
+    "Codeforces_A_-_Row_GCD": true,
+    "Codeforces_A_-_EhAb_AnD_gCd": true
   },
   "activityHistory": {
     "2026-08-10": 2,
@@ -281,13 +282,14 @@
     "2026-11-26": 1,
     "2026-11-27": 5,
     "2026-11-28": 1,
-    "2026-11-29": 5
+    "2026-11-29": 6
   },
   "todayProblems": [
     "1703D - Double Strings",
     "368B - Sereja and Suffixes",
     "270A - Fancy Fence",
     "1490C - Sum of Cubes",
-    "A - Row GCD"
+    "A - Row GCD",
+    "A - EhAb AnD gCd"
   ]
 }
