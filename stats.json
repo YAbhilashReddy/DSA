@@ -1,14 +1,14 @@
 {
-  "totalSolved": 189,
+  "totalSolved": 190,
   "currentStreak": 10,
   "maxStreak": 13,
   "lastSyncDate": "2026-11-29",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 33,
     "medium": 16,
     "hard": 1,
-    "basic": 139
+    "basic": 140
   },
   "syncedProblems": {
     "LeetCode_Count_the_Digits_That_Divide_a_Number": true,
@@ -199,7 +199,8 @@
     "Codeforces_B_-_Grapefruit_Juice": true,
     "Codeforces_D_-_Unexpected_Precipitation": true,
     "LeetCode_Count_Consistent_Subarrays_I": true,
-    "Codeforces_1703D_-_Double_Strings": true
+    "Codeforces_1703D_-_Double_Strings": true,
+    "Codeforces_368B_-_Sereja_and_Suffixes": true
   },
   "activityHistory": {
     "2026-08-10": 2,
@@ -277,9 +278,10 @@
     "2026-11-26": 1,
     "2026-11-27": 5,
     "2026-11-28": 1,
-    "2026-11-29": 1
+    "2026-11-29": 2
   },
   "todayProblems": [
-    "1703D - Double Strings"
+    "1703D - Double Strings",
+    "368B - Sereja and Suffixes"
   ]
 }
