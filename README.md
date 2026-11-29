@@ -190,3 +190,4 @@
 | 188 | [Count Consistent Subarrays I](./LeetCode/Easy/Count%20Consistent%20Subarrays%20I) | [LeetCode](https://leetcode.com/problems/count-consistent-subarrays-i/) | Easy | 28 Nov 2026 | 11:52 pm |
 | 189 | [1703D - Double Strings](./Codeforces/basic/1703D%20-%20Double%20Strings) | [Codeforces](https://codeforces.com/problemset/problem/1703/D) | basic | 29 Nov 2026 | 10:24 am |
 | 190 | [368B - Sereja and Suffixes](./Codeforces/basic/368B%20-%20Sereja%20and%20Suffixes) | [Codeforces](https://codeforces.com/problemset/problem/368/B) | basic | 29 Nov 2026 | 11:40 am |
+| 191 | [270A - Fancy Fence](./Codeforces/basic/270A%20-%20Fancy%20Fence) | [Codeforces](https://codeforces.com/problemset/problem/270/A) | basic | 29 Nov 2026 | 12:04 pm |

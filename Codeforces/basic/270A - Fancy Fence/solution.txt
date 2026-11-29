@@ -1,0 +1,28 @@
+#include<bits/stdc++.h>
+using namespace std;
+
+void solve(){
+    int a;cin>>a;
+    
+    //#1 : Interior angle and exterior angle together sum equal 180 degrees :
+    //#2 : For a regular polygon, the exterior angle must divide 360 degrees
+    //#test case 01 : a = 30 , Interior + exterior = 180 , 180 - a = 150 , 
+    //rp = 360 % 150 == 0 or not 
+    
+    int interiorAngle = 180 - a;
+    cout << (360 % interiorAngle == 0 ? "YES" : "NO") << '\n';
+}
+ 
+int main() {
+    ios_base::sync_with_stdio(false);  // Make cin/cout faster
+    cin.tie(NULL);                     // Don't unnecessarily flush cout
+    
+    int t = 1;
+    cin>>t;
+    
+    while(t--) {
+        solve();
+    }
+    
+  return 0;
+}
