@@ -1,14 +1,14 @@
 {
-  "totalSolved": 188,
-  "currentStreak": 9,
+  "totalSolved": 189,
+  "currentStreak": 10,
   "maxStreak": 13,
-  "lastSyncDate": "2026-11-28",
+  "lastSyncDate": "2026-11-29",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 33,
     "medium": 16,
     "hard": 1,
-    "basic": 138
+    "basic": 139
   },
   "syncedProblems": {
     "LeetCode_Count_the_Digits_That_Divide_a_Number": true,
@@ -198,7 +198,8 @@
     "Codeforces_A_-_Picnic_for_Two": true,
     "Codeforces_B_-_Grapefruit_Juice": true,
     "Codeforces_D_-_Unexpected_Precipitation": true,
-    "LeetCode_Count_Consistent_Subarrays_I": true
+    "LeetCode_Count_Consistent_Subarrays_I": true,
+    "Codeforces_1703D_-_Double_Strings": true
   },
   "activityHistory": {
     "2026-08-10": 2,
@@ -275,9 +276,10 @@
     "2026-11-25": 12,
     "2026-11-26": 1,
     "2026-11-27": 5,
-    "2026-11-28": 1
+    "2026-11-28": 1,
+    "2026-11-29": 1
   },
   "todayProblems": [
-    "Count Consistent Subarrays I"
+    "1703D - Double Strings"
   ]
 }

@@ -188,3 +188,4 @@
 | 186 | [B - Grapefruit Juice](./Codeforces/basic/B%20-%20Grapefruit%20Juice) | [Codeforces](https://codeforces.com/contest/2292/problem/B) | basic | 27 Nov 2026 | 08:30 pm |
 | 187 | [D - Unexpected Precipitation](./Codeforces/basic/D%20-%20Unexpected%20Precipitation) | [Codeforces](https://codeforces.com/contest/2292/problem/D) | basic | 27 Nov 2026 | 11:17 pm |
 | 188 | [Count Consistent Subarrays I](./LeetCode/Easy/Count%20Consistent%20Subarrays%20I) | [LeetCode](https://leetcode.com/problems/count-consistent-subarrays-i/) | Easy | 28 Nov 2026 | 11:52 pm |
+| 189 | [1703D - Double Strings](./Codeforces/basic/1703D%20-%20Double%20Strings) | [Codeforces](https://codeforces.com/problemset/problem/1703/D) | basic | 29 Nov 2026 | 10:24 am |
