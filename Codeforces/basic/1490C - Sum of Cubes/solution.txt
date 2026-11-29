@@ -1,0 +1,35 @@
+#include<bits/stdc++.h>
+using namespace std;
+
+void solve(){
+    long long n;cin>>n;
+    unordered_set<long long> st;
+    vector<long long> cubes;
+    int i = 1;
+    while(true) {
+        long long cube = 1LL * i * i * i;
+        if(cube >= n) break;
+        else st.insert(cube) , cubes.push_back(cube);
+        i++;
+    }
+    string ans = "NO";
+    for(long long cube : cubes) {
+        long long x = n - cube;
+        if(st.count(x)) {ans = "YES" ; break;}
+    }
+    cout << ans << '\n';
+}
+ 
+int main() {
+    ios_base::sync_with_stdio(false);  // Make cin/cout faster
+    cin.tie(NULL);                     // Don't unnecessarily flush cout
+    
+    int t = 1;
+    cin>>t;
+    
+    while(t--) {
+        solve();
+    }
+    
+  return 0;
+}
