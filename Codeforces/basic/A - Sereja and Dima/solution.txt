@@ -1,0 +1,31 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+    int n;
+    cin >> n;
+
+    vector<int> v(n);
+    for (int i = 0; i < n; i++) {
+        cin >> v[i];
+    }
+    int l = 0, r = n - 1;
+    int s = 0, d = 0;
+    bool sereja = true;
+    while (l <= r) {
+        if (v[l] > v[r]) {
+            if (sereja) s += v[l];
+            else d += v[l];
+            l++;
+        }
+        else {
+            if (sereja) s += v[r];
+            else d += v[r];
+            r--;
+        }
+        sereja = !sereja;
+    }
+    cout << s << " " << d << endl;
+
+    return 0;
+}
