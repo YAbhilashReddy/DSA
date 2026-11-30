@@ -195,3 +195,4 @@
 | 193 | [A - Row GCD](./Codeforces/basic/A%20-%20Row%20GCD) | [Codeforces](https://codeforces.com/contest/1458/problem/A) | basic | 29 Nov 2026 | 10:46 pm |
 | 194 | [A - EhAb AnD gCd](./Codeforces/basic/A%20-%20EhAb%20AnD%20gCd) | [Codeforces](https://codeforces.com/contest/1325/problem/A) | basic | 29 Nov 2026 | 10:46 pm |
 | 195 | [A - Sereja and Dima](./Codeforces/basic/A%20-%20Sereja%20and%20Dima) | [Codeforces](https://codeforces.com/contest/381/problem/A) | basic | 29 Nov 2026 | 10:46 pm |
+| 196 | [Find the Mirror Exception](./LeetCode/Easy/Find%20the%20Mirror%20Exception) | [LeetCode](https://leetcode.com/problems/find-the-mirror-exception/) | Easy | 30 Nov 2026 | 07:50 pm |
