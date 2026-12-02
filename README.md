@@ -197,3 +197,4 @@
 | 195 | [A - Sereja and Dima](./Codeforces/basic/A%20-%20Sereja%20and%20Dima) | [Codeforces](https://codeforces.com/contest/381/problem/A) | basic | 29 Nov 2026 | 10:46 pm |
 | 196 | [Find the Mirror Exception](./LeetCode/Easy/Find%20the%20Mirror%20Exception) | [LeetCode](https://leetcode.com/problems/find-the-mirror-exception/) | Easy | 30 Nov 2026 | 07:50 pm |
 | 197 | [90B - African Crossword](./Codeforces/basic/90B%20-%20African%20Crossword) | [Codeforces](https://codeforces.com/problemset/problem/90/B) | basic | 01 Dec 2026 | 07:27 pm |
+| 198 | [Subarrays Distinct Element Sum of Squares I](./LeetCode/Easy/Subarrays%20Distinct%20Element%20Sum%20of%20Squares%20I) | [LeetCode](https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-i/) | Easy | 02 Dec 2026 | 11:11 pm |
