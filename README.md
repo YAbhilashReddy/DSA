@@ -202,3 +202,4 @@
 | 200 | [2130A - Submission is All You Need](./Codeforces/basic/2130A%20-%20Submission%20is%20All%20You%20Need) | [Codeforces](https://codeforces.com/problemset/problem/2130/A) | basic | 03 Dec 2026 | 03:49 pm |
 | 201 | [433B - Kuriyama Mirais Stones](./Codeforces/basic/433B%20-%20Kuriyama%20Mirais%20Stones) | [Codeforces](https://codeforces.com/problemset/problem/433/B) | basic | 03 Dec 2026 | 03:49 pm |
 | 202 | [133A - HQ9](./Codeforces/basic/133A%20-%20HQ9) | [Codeforces](https://codeforces.com/problemset/problem/133/A) | basic | 03 Dec 2026 | 03:50 pm |
+| 203 | [617A - Elephant](./Codeforces/basic/617A%20-%20Elephant) | [Codeforces](https://codeforces.com/problemset/problem/617/A) | basic | 03 Dec 2026 | 03:50 pm |
