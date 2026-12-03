@@ -205,3 +205,4 @@
 | 203 | [617A - Elephant](./Codeforces/basic/617A%20-%20Elephant) | [Codeforces](https://codeforces.com/problemset/problem/617/A) | basic | 03 Dec 2026 | 03:50 pm |
 | 204 | [479C - Exams](./Codeforces/basic/479C%20-%20Exams) | [Codeforces](https://codeforces.com/problemset/problem/479/C) | basic | 03 Dec 2026 | 03:50 pm |
 | 205 | [2267C - GCD Treasury](./Codeforces/basic/2267C%20-%20GCD%20Treasury) | [Codeforces](https://codeforces.com/problemset/problem/2267/C) | basic | 03 Dec 2026 | 03:50 pm |
+| 206 | [1919B - Plus-Minus Split](./Codeforces/basic/1919B%20-%20Plus-Minus%20Split) | [Codeforces](https://codeforces.com/problemset/problem/1919/B) | basic | 03 Dec 2026 | 03:50 pm |

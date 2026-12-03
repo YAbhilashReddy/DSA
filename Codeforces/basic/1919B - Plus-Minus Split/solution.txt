@@ -1,0 +1,28 @@
+// Source: https://usaco.guide/general/io
+
+#include <bits/stdc++.h>
+using namespace std;
+#define all(x) x.begin(),x.end()
+void solve(){
+    int a;
+    cin>>a;
+    string n;
+    cin>>n;
+    int m=0,p=0;
+    for(int i=0; i<a; i++){
+        if(n[i]=='-'){
+            m++;
+        }
+        else if(n[i]=='+'){
+            p++;
+        }
+    }
+    cout<<abs(m-p)<<"\n";
+}
+int main() {
+    int t;
+    cin>>t;
+    while(t--){
+        solve();
+    }
+}
