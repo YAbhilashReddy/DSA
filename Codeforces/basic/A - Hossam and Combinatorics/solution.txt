@@ -1,0 +1,34 @@
+#include<bits/stdc++.h>
+using namespace std;
+
+void solve(){
+    int n;cin>>n;
+    vector<int> arr(n);
+    int mini = INT_MAX , maxi = INT_MIN;
+    for(int i = 0 ; i < n ; i++) {
+        cin>>arr[i];
+        mini = min(mini , arr[i]);
+        maxi = max(maxi , arr[i]);
+    }
+    
+    int maxdiff = maxi - mini;
+    int f = 0 , l = 0;
+    for(int i : arr) f += (mini == i) , l += (maxi == i);
+    long long ans = 2LL * f * l;
+    if(mini == maxi) ans = 1LL * n * (n-1);
+    cout << ans << '\n';
+}
+ 
+int main() {
+    ios_base::sync_with_stdio(false);  // Make cin/cout faster
+    cin.tie(NULL);                     // Don't unnecessarily flush cout
+    
+    int t = 1;
+    cin>>t;
+    
+    while(t--) {
+        solve();
+    }
+    
+  return 0;
+}

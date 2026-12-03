@@ -198,3 +198,4 @@
 | 196 | [Find the Mirror Exception](./LeetCode/Easy/Find%20the%20Mirror%20Exception) | [LeetCode](https://leetcode.com/problems/find-the-mirror-exception/) | Easy | 30 Nov 2026 | 07:50 pm |
 | 197 | [90B - African Crossword](./Codeforces/basic/90B%20-%20African%20Crossword) | [Codeforces](https://codeforces.com/problemset/problem/90/B) | basic | 01 Dec 2026 | 07:27 pm |
 | 198 | [Subarrays Distinct Element Sum of Squares I](./LeetCode/Easy/Subarrays%20Distinct%20Element%20Sum%20of%20Squares%20I) | [LeetCode](https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-i/) | Easy | 02 Dec 2026 | 11:11 pm |
+| 199 | [A - Hossam and Combinatorics](./Codeforces/basic/A%20-%20Hossam%20and%20Combinatorics) | [Codeforces](https://codeforces.com/contest/1771/problem/A) | basic | 03 Dec 2026 | 02:50 pm |
