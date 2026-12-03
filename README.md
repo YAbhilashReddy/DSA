@@ -208,3 +208,4 @@
 | 206 | [1919B - Plus-Minus Split](./Codeforces/basic/1919B%20-%20Plus-Minus%20Split) | [Codeforces](https://codeforces.com/problemset/problem/1919/B) | basic | 03 Dec 2026 | 03:50 pm |
 | 207 | [1765M - Minimum LCM](./Codeforces/basic/1765M%20-%20Minimum%20LCM) | [Codeforces](https://codeforces.com/problemset/problem/1765/M) | basic | 03 Dec 2026 | 03:50 pm |
 | 208 | [1620A - Equal or Not Equal](./Codeforces/basic/1620A%20-%20Equal%20or%20Not%20Equal) | [Codeforces](https://codeforces.com/problemset/problem/1620/A) | basic | 03 Dec 2026 | 03:50 pm |
+| 209 | [2287C - Cirno and the Math Problem](./Codeforces/basic/2287C%20-%20Cirno%20and%20the%20Math%20Problem) | [Codeforces](https://codeforces.com/problemset/problem/2287/C) | basic | 03 Dec 2026 | 03:50 pm |

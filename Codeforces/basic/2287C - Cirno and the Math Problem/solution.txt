@@ -1,0 +1,75 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+vector<int> compute_mobius(int m) {
+    vector<int> mu(m + 1, 0);
+    vector<int> primes;
+    vector<bool> is_composite(m + 1, false);
+
+    if (m >= 1) {
+        mu[1] = 1;
+    }
+
+    for (int i = 2; i <= m; ++i) {
+        if (!is_composite[i]) {
+            primes.push_back(i);
+            mu[i] = -1;
+        }
+
+        for (int p : primes) {
+            if (1LL * i * p > m) break;
+            
+            is_composite[i * p] = true;
+            
+            if (i % p == 0) {
+                mu[i * p] = 0;
+                break;
+            } else {
+                mu[i * p] = -mu[i];
+            }
+        }
+    }
+
+    return mu;
+}
+
+const int M = 5e4;
+vector divs(M + 1, vector<int>());
+bitset<M + 1> dp[M + 1];
+bitset<M + 1> snap[M + 1];
+
+void solve() {
+	int n, m;
+	cin >> n >> m;
+	
+	int ans = 0;
+	ans = (ans + snap[m][n]) % 2;
+	cout << ans << endl;
+}
+ 
+int main() {
+    ios_base::sync_with_stdio(false);
+    cin.tie(nullptr);
+	
+	auto mu = compute_mobius(M);
+	for (int i = 1; i <= M; i ++) {
+		if (mu[i] == 0) continue;
+		for (int j = i + i; j <= M; j += i) divs[j].push_back(i);
+	}
+	
+	for (int x = 1; x <= M; x ++) {
+		for (int y : divs[x]) dp[x] ^= dp[y];
+		dp[x][0] = 1;
+		
+		dp[x] <<= 1;
+		snap[x] = snap[x - 1] ^ dp[x];
+		for (int y : divs[x]) dp[y] ^= dp[x];
+	}
+
+    int T = 1;
+    cin >> T;
+
+    while (T--) {
+        solve();
+    }
+}
