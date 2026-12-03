@@ -1,14 +1,14 @@
 {
-  "totalSolved": 206,
+  "totalSolved": 207,
   "currentStreak": 14,
   "maxStreak": 14,
   "lastSyncDate": "2026-12-03",
-  "todayCount": 8,
+  "todayCount": 9,
   "difficultyCounts": {
     "easy": 35,
     "medium": 16,
     "hard": 1,
-    "basic": 154
+    "basic": 155
   },
   "syncedProblems": {
     "LeetCode_Count_the_Digits_That_Divide_a_Number": true,
@@ -216,7 +216,8 @@
     "Codeforces_617A_-_Elephant": true,
     "Codeforces_479C_-_Exams": true,
     "Codeforces_2267C_-_GCD_Treasury": true,
-    "Codeforces_1919B_-_Plus-Minus_Split": true
+    "Codeforces_1919B_-_Plus-Minus_Split": true,
+    "Codeforces_1765M_-_Minimum_LCM": true
   },
   "activityHistory": {
     "2026-08-10": 2,
@@ -298,7 +299,7 @@
     "2026-11-30": 1,
     "2026-12-01": 1,
     "2026-12-02": 1,
-    "2026-12-03": 8
+    "2026-12-03": 9
   },
   "todayProblems": [
     "A - Hossam and Combinatorics",
@@ -308,6 +309,7 @@
     "617A - Elephant",
     "479C - Exams",
     "2267C - GCD Treasury",
-    "1919B - Plus-Minus Split"
+    "1919B - Plus-Minus Split",
+    "1765M - Minimum LCM"
   ]
 }
