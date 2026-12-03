@@ -1,0 +1,21 @@
+import sys
+input = sys.stdin.readline
+print = sys.stdout.write
+
+def solve():
+    string = input().strip()
+    temHQ9Plus = False
+    
+    for char in string:
+        if char == 'H' or char == 'Q' or char == '9':
+            temHQ9Plus = True
+            break
+    
+    if temHQ9Plus:
+       print("YES\n")
+    else:
+       print("NO\n")
+    
+
+if __name__ == "__main__":
+    solve()
