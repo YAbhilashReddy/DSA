@@ -200,3 +200,4 @@
 | 198 | [Subarrays Distinct Element Sum of Squares I](./LeetCode/Easy/Subarrays%20Distinct%20Element%20Sum%20of%20Squares%20I) | [LeetCode](https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-i/) | Easy | 02 Dec 2026 | 11:11 pm |
 | 199 | [A - Hossam and Combinatorics](./Codeforces/basic/A%20-%20Hossam%20and%20Combinatorics) | [Codeforces](https://codeforces.com/contest/1771/problem/A) | basic | 03 Dec 2026 | 02:50 pm |
 | 200 | [2130A - Submission is All You Need](./Codeforces/basic/2130A%20-%20Submission%20is%20All%20You%20Need) | [Codeforces](https://codeforces.com/problemset/problem/2130/A) | basic | 03 Dec 2026 | 03:49 pm |
+| 201 | [433B - Kuriyama Mirais Stones](./Codeforces/basic/433B%20-%20Kuriyama%20Mirais%20Stones) | [Codeforces](https://codeforces.com/problemset/problem/433/B) | basic | 03 Dec 2026 | 03:49 pm |

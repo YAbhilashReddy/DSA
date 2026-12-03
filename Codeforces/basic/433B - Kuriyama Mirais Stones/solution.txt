@@ -1,0 +1,22 @@
+import sys
+data = sys.stdin.read().split()
+it = iter(data)
+n = int(next(it))
+rocks = [int(next(it)) for _ in range(n)]
+rocks_sorted = sorted(rocks)
+anss = list()
+sums_usual = [0] * (n + 1)
+sums_sorted = [0] * (n + 1)
+for i in range(n):
+    sums_usual[i + 1] = sums_usual[i] + rocks[i]
+    sums_sorted[i + 1] = sums_sorted[i] + rocks_sorted[i]
+q = int(next(it))
+for i in range(q):
+    type = int(next(it))
+    l = int(next(it))
+    r = int(next(it))
+    if type == 1:
+        anss.append(str(sums_usual[r] - sums_usual[l - 1]))
+    else:
+        anss.append(str(sums_sorted[r] - sums_sorted[l - 1]))
+print("\n".join(anss))
