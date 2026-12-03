@@ -207,3 +207,4 @@
 | 205 | [2267C - GCD Treasury](./Codeforces/basic/2267C%20-%20GCD%20Treasury) | [Codeforces](https://codeforces.com/problemset/problem/2267/C) | basic | 03 Dec 2026 | 03:50 pm |
 | 206 | [1919B - Plus-Minus Split](./Codeforces/basic/1919B%20-%20Plus-Minus%20Split) | [Codeforces](https://codeforces.com/problemset/problem/1919/B) | basic | 03 Dec 2026 | 03:50 pm |
 | 207 | [1765M - Minimum LCM](./Codeforces/basic/1765M%20-%20Minimum%20LCM) | [Codeforces](https://codeforces.com/problemset/problem/1765/M) | basic | 03 Dec 2026 | 03:50 pm |
+| 208 | [1620A - Equal or Not Equal](./Codeforces/basic/1620A%20-%20Equal%20or%20Not%20Equal) | [Codeforces](https://codeforces.com/problemset/problem/1620/A) | basic | 03 Dec 2026 | 03:50 pm |

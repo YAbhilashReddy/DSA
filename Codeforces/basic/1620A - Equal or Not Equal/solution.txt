@@ -1,0 +1,91 @@
+#include<bits/stdc++.h>
+using namespace std;
+
+int rt[105];
+int sz[105];
+int d[105];
+
+int an[105];
+
+
+
+int fd(int x){
+    if(rt[x]==x)return x;
+    return rt[x]=fd(rt[x]);
+
+}
+
+void unite(int a,int b){
+    int fa=fd(a),fb=fd(b);
+    if(fa==fb)return;
+    if(sz[fa]<sz[fb])swap(fa,fb);
+    sz[fa]+=sz[fb];
+    rt[fb]=fa;
+
+
+}
+
+
+void solve(){
+
+
+
+    string s;
+    cin>>s;
+
+    int n=(int)s.size();
+
+    for(int i=0;i<=n;i++){
+        d[i]=0;
+        sz[i]=1;
+        rt[i]=i;
+    }
+
+    for(int i=1;i<=n;i++){
+        int nxt;
+        i==n?nxt=1:nxt=i+1;
+        if(s[i-1]=='E'){
+            unite(i,nxt);
+        }
+
+    }
+
+    for(int i=1;i<=n;i++){
+        int nxt;
+        i==n?nxt=1:nxt=i+1;
+        if(s[i-1]=='E'){
+            if(fd(i)!=fd(nxt)){
+                cout<<"NO\n";
+                return;
+            }
+        }
+        if(s[i-1]=='N'){
+            if(fd(i)==fd(nxt)){
+                cout<<"NO\n";
+                return;
+            }
+        }
+    }
+
+    cout<<"YES\n";
+
+
+
+}
+
+
+
+int main(){
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+
+    
+    int t;
+    cin>>t;
+    while(t--)solve();
+
+
+
+
+    return 0;
+}
