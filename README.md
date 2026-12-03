@@ -203,3 +203,4 @@
 | 201 | [433B - Kuriyama Mirais Stones](./Codeforces/basic/433B%20-%20Kuriyama%20Mirais%20Stones) | [Codeforces](https://codeforces.com/problemset/problem/433/B) | basic | 03 Dec 2026 | 03:49 pm |
 | 202 | [133A - HQ9](./Codeforces/basic/133A%20-%20HQ9) | [Codeforces](https://codeforces.com/problemset/problem/133/A) | basic | 03 Dec 2026 | 03:50 pm |
 | 203 | [617A - Elephant](./Codeforces/basic/617A%20-%20Elephant) | [Codeforces](https://codeforces.com/problemset/problem/617/A) | basic | 03 Dec 2026 | 03:50 pm |
+| 204 | [479C - Exams](./Codeforces/basic/479C%20-%20Exams) | [Codeforces](https://codeforces.com/problemset/problem/479/C) | basic | 03 Dec 2026 | 03:50 pm |

@@ -1,14 +1,14 @@
 {
-  "totalSolved": 203,
+  "totalSolved": 204,
   "currentStreak": 14,
   "maxStreak": 14,
   "lastSyncDate": "2026-12-03",
-  "todayCount": 5,
+  "todayCount": 6,
   "difficultyCounts": {
     "easy": 35,
     "medium": 16,
     "hard": 1,
-    "basic": 151
+    "basic": 152
   },
   "syncedProblems": {
     "LeetCode_Count_the_Digits_That_Divide_a_Number": true,
@@ -213,7 +213,8 @@
     "Codeforces_2130A_-_Submission_is_All_You_Need": true,
     "Codeforces_433B_-_Kuriyama_Mirais_Stones": true,
     "Codeforces_133A_-_HQ9": true,
-    "Codeforces_617A_-_Elephant": true
+    "Codeforces_617A_-_Elephant": true,
+    "Codeforces_479C_-_Exams": true
   },
   "activityHistory": {
     "2026-08-10": 2,
@@ -295,13 +296,14 @@
     "2026-11-30": 1,
     "2026-12-01": 1,
     "2026-12-02": 1,
-    "2026-12-03": 5
+    "2026-12-03": 6
   },
   "todayProblems": [
     "A - Hossam and Combinatorics",
     "2130A - Submission is All You Need",
     "433B - Kuriyama Mirais Stones",
     "133A - HQ9",
-    "617A - Elephant"
+    "617A - Elephant",
+    "479C - Exams"
   ]
 }

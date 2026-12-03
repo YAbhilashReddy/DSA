@@ -1,0 +1,26 @@
+#include <bits/stdc++.h>
+using namespace std;
+using ll = long long;
+vector<pair<int,int>> nums(5010);
+int main() {
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);cout.tie(nullptr);
+    int n,ma = 0;
+    cin >> n;
+    for(int i = 0;i < n;++i){
+        cin >> nums[i].first >> nums[i].second;
+    }
+
+   
+    sort(nums.begin(), nums.begin() + n);
+
+    for(int i = 0;i < n;++i){
+        if(ma <= nums[i].second) {
+            ma = nums[i].second;
+        } 
+        else {
+            ma = nums[i].first;
+        }
+    }
+    cout << ma << "\n";
+}
