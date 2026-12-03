@@ -1,0 +1,32 @@
+#include<bits/stdc++.h>
+using namespace std;
+#define int long long
+int t,a,b,c[1000005];
+int ans;
+void check(int x){
+    int cnt=0;
+    for(int i=1;i<=a;i++){
+        if(c[i]%x==0){
+            cnt+=c[i];
+        }
+    }
+    ans=max(ans,cnt);
+}
+signed main(){
+    scanf("%lld",&t);
+    while(t--){
+        scanf("%lld %lld",&a,&b);
+        for(int i=1;i<=a;i++){
+            scanf("%lld",&c[i]);
+        }
+        ans=0;
+        for(int j=2;j*j<=b;j++){
+            if(b%j==0){
+                check(j);
+                check(b/j);
+            }
+        }
+        if(b>=2)check(b);
+        printf("%lld\n",ans);
+    }
+}
