@@ -1,0 +1,33 @@
+#include<bits/stdc++.h>
+using namespace std;
+
+void solve(){
+    int x;cin>>x;
+    if(x <= 9)  cout << x << '\n';
+    else if(x > 45) cout << -1 << '\n';
+    else {
+        int i = 9;
+        vector<int> digits;
+        while(x) {
+            if(x >= i) digits.push_back(i) , x -= i;
+            i--;
+        }
+        sort(digits.begin() , digits.end());
+        for(int i:digits) cout << i;
+        cout << '\n';
+    }
+}
+ 
+int main() {
+    ios_base::sync_with_stdio(false);  // Make cin/cout faster
+    cin.tie(NULL);                     // Don't unnecessarily flush cout
+    
+    int t = 1;
+    cin>>t;
+    
+    while(t--) {
+        solve();
+    }
+    
+  return 0;
+}

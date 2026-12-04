@@ -210,3 +210,4 @@
 | 208 | [1620A - Equal or Not Equal](./Codeforces/basic/1620A%20-%20Equal%20or%20Not%20Equal) | [Codeforces](https://codeforces.com/problemset/problem/1620/A) | basic | 03 Dec 2026 | 03:50 pm |
 | 209 | [2287C - Cirno and the Math Problem](./Codeforces/basic/2287C%20-%20Cirno%20and%20the%20Math%20Problem) | [Codeforces](https://codeforces.com/problemset/problem/2287/C) | basic | 03 Dec 2026 | 03:50 pm |
 | 210 | [Count Number of Teams](./LeetCode/Medium/Count%20Number%20of%20Teams) | [LeetCode](https://leetcode.com/problems/count-number-of-teams/) | Medium | 03 Dec 2026 | 05:07 pm |
+| 211 | [1462C - Unique Number](./Codeforces/basic/1462C%20-%20Unique%20Number) | [Codeforces](https://codeforces.com/problemset/problem/1462/C) | basic | 04 Dec 2026 | 01:45 pm |
