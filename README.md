@@ -211,3 +211,4 @@
 | 209 | [2287C - Cirno and the Math Problem](./Codeforces/basic/2287C%20-%20Cirno%20and%20the%20Math%20Problem) | [Codeforces](https://codeforces.com/problemset/problem/2287/C) | basic | 03 Dec 2026 | 03:50 pm |
 | 210 | [Count Number of Teams](./LeetCode/Medium/Count%20Number%20of%20Teams) | [LeetCode](https://leetcode.com/problems/count-number-of-teams/) | Medium | 03 Dec 2026 | 05:07 pm |
 | 211 | [1462C - Unique Number](./Codeforces/basic/1462C%20-%20Unique%20Number) | [Codeforces](https://codeforces.com/problemset/problem/1462/C) | basic | 04 Dec 2026 | 01:45 pm |
+| 212 | [First Matching Character From Both Ends](./LeetCode/Easy/First%20Matching%20Character%20From%20Both%20Ends) | [LeetCode](https://leetcode.com/problems/first-matching-character-from-both-ends/) | Easy | 04 Dec 2026 | 07:27 pm |
