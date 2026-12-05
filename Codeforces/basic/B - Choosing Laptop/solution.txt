@@ -1,0 +1,33 @@
+#include<bits/stdc++.h>
+using namespace std;
+
+void solve(){
+    int n;cin>>n;
+    vector<vector<int>> laptops(n,vector<int>(4));
+    for(int i = 0 ; i < n ; i++) {
+        for(int j = 0 ; j < 4 ; j++) cin>>laptops[i][j];
+    }
+    int ans = 0 , mini = INT_MAX;
+    for(int i = 0 ; i < n ; i++) {
+        bool outdated = false;
+        for(int j = 0 ; j < n ; j++) {
+            if(i == j) continue;
+            if(laptops[j][0] > laptops[i][0] && laptops[j][1] > laptops[i][1] && laptops[j][2] > laptops[i][2]) {
+                outdated = true; break;
+            }
+        }
+        if(!outdated) {
+            if(laptops[i][3] < mini) mini = laptops[i][3] , ans = i + 1;
+        }
+    }
+    cout << ans << '\n';
+}
+ 
+int main() {
+    ios_base::sync_with_stdio(false);  // Make cin/cout faster
+    cin.tie(NULL);                     // Don't unnecessarily flush cout
+    
+    solve();
+    
+  return 0;
+}

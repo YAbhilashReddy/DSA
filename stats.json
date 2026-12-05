@@ -1,14 +1,14 @@
 {
-  "totalSolved": 212,
-  "currentStreak": 15,
-  "maxStreak": 15,
-  "lastSyncDate": "2026-12-04",
-  "todayCount": 2,
+  "totalSolved": 213,
+  "currentStreak": 16,
+  "maxStreak": 16,
+  "lastSyncDate": "2026-12-05",
+  "todayCount": 1,
   "difficultyCounts": {
     "easy": 36,
     "medium": 17,
     "hard": 1,
-    "basic": 158
+    "basic": 159
   },
   "syncedProblems": {
     "LeetCode_Count_the_Digits_That_Divide_a_Number": true,
@@ -222,7 +222,8 @@
     "Codeforces_2287C_-_Cirno_and_the_Math_Problem": true,
     "LeetCode_Count_Number_of_Teams": true,
     "Codeforces_1462C_-_Unique_Number": true,
-    "LeetCode_First_Matching_Character_From_Both_Ends": true
+    "LeetCode_First_Matching_Character_From_Both_Ends": true,
+    "Codeforces_B_-_Choosing_Laptop": true
   },
   "activityHistory": {
     "2026-08-10": 2,
@@ -305,10 +306,10 @@
     "2026-12-01": 1,
     "2026-12-02": 1,
     "2026-12-03": 12,
-    "2026-12-04": 2
+    "2026-12-04": 2,
+    "2026-12-05": 1
   },
   "todayProblems": [
-    "1462C - Unique Number",
-    "First Matching Character From Both Ends"
+    "B - Choosing Laptop"
   ]
 }
