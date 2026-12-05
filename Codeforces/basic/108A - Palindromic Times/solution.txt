@@ -1,0 +1,22 @@
+#include<bits/stdc++.h>
+using namespace std;
+
+void solve(){
+    string s;cin>>s;
+    vector<string> times = {"00:00" , "01:10" , "02:20" , "03:30" , "04:40" , "05:50" , "10:01" , "11:11" , 
+                "12:21" , "13:31", "14:41" , "15:51" , "20:02" , "21:12" , "22:22" , "23:32"};
+    string ans = times[0];
+    for(string timee : times) {
+        if(timee > s) {ans = timee; break;}
+    }
+    cout << ans << '\n';
+}
+ 
+int main() {
+    ios_base::sync_with_stdio(false);  // Make cin/cout faster
+    cin.tie(NULL);                     // Don't unnecessarily flush cout
+    
+    solve();
+    
+  return 0;
+}

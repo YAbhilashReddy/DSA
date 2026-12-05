@@ -1,14 +1,14 @@
 {
-  "totalSolved": 213,
+  "totalSolved": 214,
   "currentStreak": 16,
   "maxStreak": 16,
   "lastSyncDate": "2026-12-05",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 36,
     "medium": 17,
     "hard": 1,
-    "basic": 159
+    "basic": 160
   },
   "syncedProblems": {
     "LeetCode_Count_the_Digits_That_Divide_a_Number": true,
@@ -223,7 +223,8 @@
     "LeetCode_Count_Number_of_Teams": true,
     "Codeforces_1462C_-_Unique_Number": true,
     "LeetCode_First_Matching_Character_From_Both_Ends": true,
-    "Codeforces_B_-_Choosing_Laptop": true
+    "Codeforces_B_-_Choosing_Laptop": true,
+    "Codeforces_108A_-_Palindromic_Times": true
   },
   "activityHistory": {
     "2026-08-10": 2,
@@ -307,9 +308,10 @@
     "2026-12-02": 1,
     "2026-12-03": 12,
     "2026-12-04": 2,
-    "2026-12-05": 1
+    "2026-12-05": 2
   },
   "todayProblems": [
-    "B - Choosing Laptop"
+    "B - Choosing Laptop",
+    "108A - Palindromic Times"
   ]
 }
