@@ -214,3 +214,4 @@
 | 212 | [First Matching Character From Both Ends](./LeetCode/Easy/First%20Matching%20Character%20From%20Both%20Ends) | [LeetCode](https://leetcode.com/problems/first-matching-character-from-both-ends/) | Easy | 04 Dec 2026 | 07:27 pm |
 | 213 | [B - Choosing Laptop](./Codeforces/basic/B%20-%20Choosing%20Laptop) | [Codeforces](https://codeforces.com/contest/106/problem/B) | basic | 05 Dec 2026 | 07:22 pm |
 | 214 | [108A - Palindromic Times](./Codeforces/basic/108A%20-%20Palindromic%20Times) | [Codeforces](https://codeforces.com/problemset/problem/108/A) | basic | 05 Dec 2026 | 07:39 pm |
+| 215 | [Minimum String Length After Removing Substrings](./LeetCode/Easy/Minimum%20String%20Length%20After%20Removing%20Substrings) | [LeetCode](https://leetcode.com/problems/minimum-string-length-after-removing-substrings/) | Easy | 05 Dec 2026 | 08:13 pm |
