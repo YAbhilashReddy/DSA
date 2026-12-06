@@ -218,3 +218,4 @@
 | 216 | [2280A - Are They the Same](./Codeforces/basic/2280A%20-%20Are%20They%20the%20Same) | [Codeforces](https://codeforces.com/problemset/problem/2280/A) | basic | 06 Dec 2026 | 10:16 am |
 | 217 | [1796B - Asterisk-Minor Template](./Codeforces/basic/1796B%20-%20Asterisk-Minor%20Template) | [Codeforces](https://codeforces.com/problemset/problem/1796/B) | basic | 06 Dec 2026 | 10:37 am |
 | 218 | [2121A - Letter Home](./Codeforces/basic/2121A%20-%20Letter%20Home) | [Codeforces](https://codeforces.com/problemset/problem/2121/A) | basic | 06 Dec 2026 | 10:58 am |
+| 219 | [435A - Queue on Bus Stop](./Codeforces/basic/435A%20-%20Queue%20on%20Bus%20Stop) | [Codeforces](https://codeforces.com/problemset/problem/435/A) | basic | 06 Dec 2026 | 11:11 am |

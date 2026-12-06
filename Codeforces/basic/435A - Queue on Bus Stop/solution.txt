@@ -1,0 +1,23 @@
+#include<bits/stdc++.h>
+using namespace std;
+
+void solve(){
+    int n,k;cin>>n>>k;
+    int buses = 0 , sum = 0;
+    for(int i = 0 ; i < n ; i++) {
+        int p;cin>>p;
+        sum += p;
+        if(sum > k) buses++ , sum = p;
+    }
+    if(sum) buses++;
+    cout << buses << '\n';
+}
+ 
+int main() {
+    ios_base::sync_with_stdio(false);  // Make cin/cout faster
+    cin.tie(NULL);                     // Don't unnecessarily flush cout
+    
+    solve();
+    
+  return 0;
+}
