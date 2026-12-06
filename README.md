@@ -219,3 +219,4 @@
 | 217 | [1796B - Asterisk-Minor Template](./Codeforces/basic/1796B%20-%20Asterisk-Minor%20Template) | [Codeforces](https://codeforces.com/problemset/problem/1796/B) | basic | 06 Dec 2026 | 10:37 am |
 | 218 | [2121A - Letter Home](./Codeforces/basic/2121A%20-%20Letter%20Home) | [Codeforces](https://codeforces.com/problemset/problem/2121/A) | basic | 06 Dec 2026 | 10:58 am |
 | 219 | [435A - Queue on Bus Stop](./Codeforces/basic/435A%20-%20Queue%20on%20Bus%20Stop) | [Codeforces](https://codeforces.com/problemset/problem/435/A) | basic | 06 Dec 2026 | 11:11 am |
+| 220 | [420A - Start Up](./Codeforces/basic/420A%20-%20Start%20Up) | [Codeforces](https://codeforces.com/problemset/problem/420/A) | basic | 06 Dec 2026 | 11:24 am |
