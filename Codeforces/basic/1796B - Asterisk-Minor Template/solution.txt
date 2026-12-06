@@ -1,0 +1,47 @@
+#include<bits/stdc++.h>
+using namespace std;
+
+void solve(){
+    string a,b;cin>>a>>b;
+    if(a[0] == b[0]) {
+        cout << "YES\n";
+        string ans = "";
+        ans.push_back(a[0]) , ans.push_back('*');
+        cout << ans << '\n';
+    }
+    else if(a.back() == b.back()) {
+        cout << "YES\n";
+        string ans = "";
+        ans.push_back('*') , ans.push_back(a.back());
+        cout << ans << '\n';
+    } else {
+        bool r = true;
+        for(int i = 0 ; i < b.length()-1 ; i++) {
+            string s = "";
+            s.push_back(b[i]) , s.push_back(b[i+1]);
+            if(a.find(s) != string::npos) {
+                r = false;
+                cout << "YES\n";
+                cout << "*";
+                cout << s;
+                cout << "*\n";
+                break;
+            }
+        }
+        if(r) cout << "NO\n";
+    }
+}
+ 
+int main() {
+    ios_base::sync_with_stdio(false);  // Make cin/cout faster
+    cin.tie(NULL);                     // Don't unnecessarily flush cout
+    
+    int t = 1;
+    cin>>t;
+    
+    while(t--) {
+        solve();
+    }
+    
+  return 0;
+}

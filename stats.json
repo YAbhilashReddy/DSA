@@ -1,14 +1,14 @@
 {
-  "totalSolved": 216,
+  "totalSolved": 217,
   "currentStreak": 17,
   "maxStreak": 17,
   "lastSyncDate": "2026-12-06",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 37,
     "medium": 17,
     "hard": 1,
-    "basic": 161
+    "basic": 162
   },
   "syncedProblems": {
     "LeetCode_Count_the_Digits_That_Divide_a_Number": true,
@@ -226,7 +226,8 @@
     "Codeforces_B_-_Choosing_Laptop": true,
     "Codeforces_108A_-_Palindromic_Times": true,
     "LeetCode_Minimum_String_Length_After_Removing_Substrings": true,
-    "Codeforces_2280A_-_Are_They_the_Same": true
+    "Codeforces_2280A_-_Are_They_the_Same": true,
+    "Codeforces_1796B_-_Asterisk-Minor_Template": true
   },
   "activityHistory": {
     "2026-08-10": 2,
@@ -311,9 +312,10 @@
     "2026-12-03": 12,
     "2026-12-04": 2,
     "2026-12-05": 3,
-    "2026-12-06": 1
+    "2026-12-06": 2
   },
   "todayProblems": [
-    "2280A - Are They the Same"
+    "2280A - Are They the Same",
+    "1796B - Asterisk-Minor Template"
   ]
 }
