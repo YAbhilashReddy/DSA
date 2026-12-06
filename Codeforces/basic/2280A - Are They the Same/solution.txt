@@ -1,0 +1,45 @@
+#include<bits/stdc++.h>
+using namespace std;
+
+// ODD + ODD = EVEN :
+// EVEN + EVEN = EVEN :
+// EVEN + ODD = ODD :
+
+void solve(){
+    int n,k;cin>>n>>k;
+    
+    int party = k % 2;
+    int aeven = 0 , beven = 0;
+    
+    for(int i = 0 ; i < n ; i++) {
+        int x;cin>>x;
+        aeven += (x % 2 == 0);
+    }
+    
+    for(int i = 0 ; i < n ; i++) {
+        int x;cin>>x;
+        beven += (x % 2 == 0);
+    }
+    
+    string ans = "NO";
+    
+    //if k is even , odd elements become even, but even elements cannot become to odd :
+    if(k % 2 == 0 && beven >= aeven) ans = "YES";
+    else if(k % 2 == 1 && beven <= aeven) ans = "YES";
+    
+    cout << ans << '\n';
+}
+ 
+int main() {
+    ios_base::sync_with_stdio(false);  // Make cin/cout faster
+    cin.tie(NULL);                     // Don't unnecessarily flush cout
+    
+    int t = 1;
+    cin>>t;
+    
+    while(t--) {
+        solve();
+    }
+    
+  return 0;
+}
