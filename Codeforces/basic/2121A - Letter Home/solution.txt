@@ -1,0 +1,32 @@
+#include<bits/stdc++.h>
+using namespace std;
+
+void solve(){
+    int n,s;cin>>n>>s;
+    int mini = INT_MAX , maxi = INT_MIN;
+    for(int i = 0 ; i < n ; i++) {
+        int x;cin>>x;
+        mini = min(mini , x);
+        maxi = max(maxi , x);
+    }
+    if(mini == s && maxi == s) cout << 0 << '\n';
+    else {
+        int option1 = abs(s - mini) + abs(maxi - mini);
+        int option2 = abs(maxi - s) + abs(maxi - mini);
+        cout << min(option1 , option2) << '\n';
+    }
+}
+ 
+int main() {
+    ios_base::sync_with_stdio(false);  // Make cin/cout faster
+    cin.tie(NULL);                     // Don't unnecessarily flush cout
+    
+    int t = 1;
+    cin>>t;
+    
+    while(t--) {
+        solve();
+    }
+    
+  return 0;
+}
