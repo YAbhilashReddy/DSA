@@ -1,0 +1,28 @@
+#include<bits/stdc++.h>
+using namespace std;
+
+void solve(){
+    int n,k;cin>>n>>k;
+    vector<int> arr;
+    int c = 1 , maxi = 1;
+    for(int i = 0 ; i < n ; i++) {
+        int x;cin>>x;
+        if(!i) arr.push_back(x);
+        else {
+            if(arr.back() != x) c++;
+            else maxi = max(maxi , c) , c = 1;
+            arr.push_back(x);
+        }
+    }
+    maxi = max(maxi , c) ;
+    cout << maxi << '\n';
+}
+    
+int main() {
+    ios_base::sync_with_stdio(false);  // Make cin/cout faster
+    cin.tie(NULL);                     // Don't unnecessarily flush cout
+    
+    solve();
+    
+  return 0;
+}

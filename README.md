@@ -221,3 +221,4 @@
 | 219 | [435A - Queue on Bus Stop](./Codeforces/basic/435A%20-%20Queue%20on%20Bus%20Stop) | [Codeforces](https://codeforces.com/problemset/problem/435/A) | basic | 06 Dec 2026 | 11:11 am |
 | 220 | [420A - Start Up](./Codeforces/basic/420A%20-%20Start%20Up) | [Codeforces](https://codeforces.com/problemset/problem/420/A) | basic | 06 Dec 2026 | 11:24 am |
 | 221 | [Implement Stack using Queues](./LeetCode/Easy/Implement%20Stack%20using%20Queues) | [LeetCode](https://leetcode.com/problems/implement-stack-using-queues/) | Easy | 06 Dec 2026 | 11:34 am |
+| 222 | [1090M - The Pleasant Walk](./Codeforces/basic/1090M%20-%20The%20Pleasant%20Walk) | [Codeforces](https://codeforces.com/problemset/problem/1090/M) | basic | 07 Dec 2026 | 06:08 pm |

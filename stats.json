@@ -1,14 +1,14 @@
 {
-  "totalSolved": 221,
-  "currentStreak": 17,
-  "maxStreak": 17,
-  "lastSyncDate": "2026-12-06",
-  "todayCount": 6,
+  "totalSolved": 222,
+  "currentStreak": 18,
+  "maxStreak": 18,
+  "lastSyncDate": "2026-12-07",
+  "todayCount": 1,
   "difficultyCounts": {
     "easy": 38,
     "medium": 17,
     "hard": 1,
-    "basic": 165
+    "basic": 166
   },
   "syncedProblems": {
     "LeetCode_Count_the_Digits_That_Divide_a_Number": true,
@@ -231,7 +231,8 @@
     "Codeforces_2121A_-_Letter_Home": true,
     "Codeforces_435A_-_Queue_on_Bus_Stop": true,
     "Codeforces_420A_-_Start_Up": true,
-    "LeetCode_Implement_Stack_using_Queues": true
+    "LeetCode_Implement_Stack_using_Queues": true,
+    "Codeforces_1090M_-_The_Pleasant_Walk": true
   },
   "activityHistory": {
     "2026-08-10": 2,
@@ -316,14 +317,10 @@
     "2026-12-03": 12,
     "2026-12-04": 2,
     "2026-12-05": 3,
-    "2026-12-06": 6
+    "2026-12-06": 6,
+    "2026-12-07": 1
   },
   "todayProblems": [
-    "2280A - Are They the Same",
-    "1796B - Asterisk-Minor Template",
-    "2121A - Letter Home",
-    "435A - Queue on Bus Stop",
-    "420A - Start Up",
-    "Implement Stack using Queues"
+    "1090M - The Pleasant Walk"
   ]
 }
