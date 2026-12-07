@@ -223,3 +223,4 @@
 | 221 | [Implement Stack using Queues](./LeetCode/Easy/Implement%20Stack%20using%20Queues) | [LeetCode](https://leetcode.com/problems/implement-stack-using-queues/) | Easy | 06 Dec 2026 | 11:34 am |
 | 222 | [1090M - The Pleasant Walk](./Codeforces/basic/1090M%20-%20The%20Pleasant%20Walk) | [Codeforces](https://codeforces.com/problemset/problem/1090/M) | basic | 07 Dec 2026 | 06:08 pm |
 | 223 | [234B - Reading](./Codeforces/basic/234B%20-%20Reading) | [Codeforces](https://codeforces.com/problemset/problem/234/B) | basic | 07 Dec 2026 | 06:57 pm |
+| 224 | [Min Stack](./LeetCode/Medium/Min%20Stack) | [LeetCode](https://leetcode.com/problems/min-stack/) | Medium | 07 Dec 2026 | 10:44 pm |
