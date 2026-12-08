@@ -1,12 +1,12 @@
 {
-  "totalSolved": 224,
-  "currentStreak": 18,
-  "maxStreak": 18,
-  "lastSyncDate": "2026-12-07",
-  "todayCount": 3,
+  "totalSolved": 225,
+  "currentStreak": 19,
+  "maxStreak": 19,
+  "lastSyncDate": "2026-12-08",
+  "todayCount": 1,
   "difficultyCounts": {
     "easy": 38,
-    "medium": 18,
+    "medium": 19,
     "hard": 1,
     "basic": 167
   },
@@ -234,7 +234,8 @@
     "LeetCode_Implement_Stack_using_Queues": true,
     "Codeforces_1090M_-_The_Pleasant_Walk": true,
     "Codeforces_234B_-_Reading": true,
-    "LeetCode_Min_Stack": true
+    "LeetCode_Min_Stack": true,
+    "LeetCode_Minimum_Average_Difference": true
   },
   "activityHistory": {
     "2026-08-10": 2,
@@ -320,11 +321,10 @@
     "2026-12-04": 2,
     "2026-12-05": 3,
     "2026-12-06": 6,
-    "2026-12-07": 3
+    "2026-12-07": 3,
+    "2026-12-08": 1
   },
   "todayProblems": [
-    "1090M - The Pleasant Walk",
-    "234B - Reading",
-    "Min Stack"
+    "Minimum Average Difference"
   ]
 }
