@@ -225,3 +225,4 @@
 | 223 | [234B - Reading](./Codeforces/basic/234B%20-%20Reading) | [Codeforces](https://codeforces.com/problemset/problem/234/B) | basic | 07 Dec 2026 | 06:57 pm |
 | 224 | [Min Stack](./LeetCode/Medium/Min%20Stack) | [LeetCode](https://leetcode.com/problems/min-stack/) | Medium | 07 Dec 2026 | 10:44 pm |
 | 225 | [Minimum Average Difference](./LeetCode/Medium/Minimum%20Average%20Difference) | [LeetCode](https://leetcode.com/problems/minimum-average-difference/) | Medium | 08 Dec 2026 | 03:25 pm |
+| 226 | [Count the Number of Consistent Strings](./LeetCode/Easy/Count%20the%20Number%20of%20Consistent%20Strings) | [LeetCode](https://leetcode.com/problems/count-the-number-of-consistent-strings/) | Easy | 09 Dec 2026 | 11:29 pm |
