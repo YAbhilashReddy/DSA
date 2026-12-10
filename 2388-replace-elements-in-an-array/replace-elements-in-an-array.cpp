@@ -7,12 +7,11 @@ public:
             int k = operation[0] , v = operation[1];
             if(freq[k]) {
                 int idx = freq[k];
+                nums[idx-1] = v;
                 freq.erase(k);
                 freq[v] = idx;
             }
         }
-        vector<int> ans(nums.size());
-        for(auto [k,v] : freq) ans[v-1] = k;
-        return ans;
+        return nums;
     }
 };
