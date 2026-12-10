@@ -1,0 +1,24 @@
+#include<bits/stdc++.h>
+using namespace std;
+
+void solve(){
+    long long n,k;cin>>n>>k;
+    long long mini = k + k / 2; // possible minimum : sequence = [1,2,1,2,1.....] :
+    long long maxi = 3 * k - k / 2; // possible maximun : sequence = [3,2,3,2,3.....] :
+    //checking 'n' lies in this range or not :
+    cout << (n >= mini && n <= maxi ? "YES" : "NO") << '\n';
+}
+ 
+int main() {
+    ios_base::sync_with_stdio(false);  // Make cin/cout faster
+    cin.tie(NULL);                     // Don't unnecessarily flush cout
+    
+    int t = 1;
+    cin>>t;
+    
+    while(t--) {
+        solve();
+    }
+    
+  return 0;
+}

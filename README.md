@@ -226,3 +226,4 @@
 | 224 | [Min Stack](./LeetCode/Medium/Min%20Stack) | [LeetCode](https://leetcode.com/problems/min-stack/) | Medium | 07 Dec 2026 | 10:44 pm |
 | 225 | [Minimum Average Difference](./LeetCode/Medium/Minimum%20Average%20Difference) | [LeetCode](https://leetcode.com/problems/minimum-average-difference/) | Medium | 08 Dec 2026 | 03:25 pm |
 | 226 | [Count the Number of Consistent Strings](./LeetCode/Easy/Count%20the%20Number%20of%20Consistent%20Strings) | [LeetCode](https://leetcode.com/problems/count-the-number-of-consistent-strings/) | Easy | 09 Dec 2026 | 11:29 pm |
+| 227 | [B - Koshary II](./Codeforces/basic/B%20-%20Koshary%20II) | [Codeforces](https://codeforces.com/contest/2294/problem/B) | basic | 10 Dec 2026 | 06:50 pm |
