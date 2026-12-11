@@ -1,14 +1,14 @@
 {
-  "totalSolved": 227,
-  "currentStreak": 21,
-  "maxStreak": 21,
-  "lastSyncDate": "2026-12-10",
+  "totalSolved": 228,
+  "currentStreak": 22,
+  "maxStreak": 22,
+  "lastSyncDate": "2026-12-11",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 39,
     "medium": 19,
     "hard": 1,
-    "basic": 168
+    "basic": 169
   },
   "syncedProblems": {
     "LeetCode_Count_the_Digits_That_Divide_a_Number": true,
@@ -237,7 +237,8 @@
     "LeetCode_Min_Stack": true,
     "LeetCode_Minimum_Average_Difference": true,
     "LeetCode_Count_the_Number_of_Consistent_Strings": true,
-    "Codeforces_B_-_Koshary_II": true
+    "Codeforces_B_-_Koshary_II": true,
+    "Codeforces_839A_-_Arya_and_Bran": true
   },
   "activityHistory": {
     "2026-08-10": 2,
@@ -326,9 +327,10 @@
     "2026-12-07": 3,
     "2026-12-08": 1,
     "2026-12-09": 1,
-    "2026-12-10": 1
+    "2026-12-10": 1,
+    "2026-12-11": 1
   },
   "todayProblems": [
-    "B - Koshary II"
+    "839A - Arya and Bran"
   ]
 }
