@@ -1,0 +1,22 @@
+#include<bits/stdc++.h>
+using namespace std;
+
+void solve(){
+    int n;cin>>n;
+    vector<int> a(n) , b(n);
+    long long sum = 0 ;
+    for(int i = 0 ; i < n ; i++) cin>>a[i] , sum += a[i];
+    for(int i = 0 ; i < n ; i++) cin>>b[i];
+    sort(b.begin() , b.end());
+    long long prevtwo = b.back() + b[n-2];
+    cout << (prevtwo >= sum ? "YES" : "NO") << '\n';
+}
+ 
+int main() {
+    ios_base::sync_with_stdio(false);  // Make cin/cout faster
+    cin.tie(NULL);                     // Don't unnecessarily flush cout
+    
+    solve();
+    
+  return 0;
+}

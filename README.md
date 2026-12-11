@@ -228,3 +228,4 @@
 | 226 | [Count the Number of Consistent Strings](./LeetCode/Easy/Count%20the%20Number%20of%20Consistent%20Strings) | [LeetCode](https://leetcode.com/problems/count-the-number-of-consistent-strings/) | Easy | 09 Dec 2026 | 11:29 pm |
 | 227 | [B - Koshary II](./Codeforces/basic/B%20-%20Koshary%20II) | [Codeforces](https://codeforces.com/contest/2294/problem/B) | basic | 10 Dec 2026 | 06:50 pm |
 | 228 | [839A - Arya and Bran](./Codeforces/basic/839A%20-%20Arya%20and%20Bran) | [Codeforces](https://codeforces.com/problemset/problem/839/A) | basic | 11 Dec 2026 | 03:01 pm |
+| 229 | [892A - Greed](./Codeforces/basic/892A%20-%20Greed) | [Codeforces](https://codeforces.com/problemset/problem/892/A) | basic | 11 Dec 2026 | 03:22 pm |

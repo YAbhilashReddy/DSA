@@ -1,14 +1,14 @@
 {
-  "totalSolved": 228,
+  "totalSolved": 229,
   "currentStreak": 22,
   "maxStreak": 22,
   "lastSyncDate": "2026-12-11",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 39,
     "medium": 19,
     "hard": 1,
-    "basic": 169
+    "basic": 170
   },
   "syncedProblems": {
     "LeetCode_Count_the_Digits_That_Divide_a_Number": true,
@@ -238,7 +238,8 @@
     "LeetCode_Minimum_Average_Difference": true,
     "LeetCode_Count_the_Number_of_Consistent_Strings": true,
     "Codeforces_B_-_Koshary_II": true,
-    "Codeforces_839A_-_Arya_and_Bran": true
+    "Codeforces_839A_-_Arya_and_Bran": true,
+    "Codeforces_892A_-_Greed": true
   },
   "activityHistory": {
     "2026-08-10": 2,
@@ -328,9 +329,10 @@
     "2026-12-08": 1,
     "2026-12-09": 1,
     "2026-12-10": 1,
-    "2026-12-11": 1
+    "2026-12-11": 2
   },
   "todayProblems": [
-    "839A - Arya and Bran"
+    "839A - Arya and Bran",
+    "892A - Greed"
   ]
 }
