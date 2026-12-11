@@ -230,3 +230,4 @@
 | 228 | [839A - Arya and Bran](./Codeforces/basic/839A%20-%20Arya%20and%20Bran) | [Codeforces](https://codeforces.com/problemset/problem/839/A) | basic | 11 Dec 2026 | 03:01 pm |
 | 229 | [892A - Greed](./Codeforces/basic/892A%20-%20Greed) | [Codeforces](https://codeforces.com/problemset/problem/892/A) | basic | 11 Dec 2026 | 03:22 pm |
 | 230 | [45A - Codecraft III](./Codeforces/basic/45A%20-%20Codecraft%20III) | [Codeforces](https://codeforces.com/problemset/problem/45/A) | basic | 11 Dec 2026 | 03:48 pm |
+| 231 | [Replace Elements in an Array](./LeetCode/Medium/Replace%20Elements%20in%20an%20Array) | [LeetCode](https://leetcode.com/problems/replace-elements-in-an-array/) | Medium | 11 Dec 2026 | 03:49 pm |
