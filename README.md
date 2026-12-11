@@ -229,3 +229,4 @@
 | 227 | [B - Koshary II](./Codeforces/basic/B%20-%20Koshary%20II) | [Codeforces](https://codeforces.com/contest/2294/problem/B) | basic | 10 Dec 2026 | 06:50 pm |
 | 228 | [839A - Arya and Bran](./Codeforces/basic/839A%20-%20Arya%20and%20Bran) | [Codeforces](https://codeforces.com/problemset/problem/839/A) | basic | 11 Dec 2026 | 03:01 pm |
 | 229 | [892A - Greed](./Codeforces/basic/892A%20-%20Greed) | [Codeforces](https://codeforces.com/problemset/problem/892/A) | basic | 11 Dec 2026 | 03:22 pm |
+| 230 | [45A - Codecraft III](./Codeforces/basic/45A%20-%20Codecraft%20III) | [Codeforces](https://codeforces.com/problemset/problem/45/A) | basic | 11 Dec 2026 | 03:48 pm |

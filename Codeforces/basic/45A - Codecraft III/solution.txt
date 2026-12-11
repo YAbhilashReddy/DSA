@@ -1,0 +1,22 @@
+#include<bits/stdc++.h>
+using namespace std;
+
+void solve(){
+    vector<string> months = {"January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"};
+    string s;cin>>s;
+    int n;cin>>n;
+    if(n % 12 == 0) {cout << s << '\n'; return;}
+    int monthNo = 0;
+    for(int i = 0 ; i < 12 ; i++) if(months[i] == s) monthNo = i;
+    n = (n + monthNo) % 12;
+    cout << months[n] << '\n';
+}
+ 
+int main() {
+    ios_base::sync_with_stdio(false);  // Make cin/cout faster
+    cin.tie(NULL);                     // Don't unnecessarily flush cout
+    
+    solve();
+    
+  return 0;
+}
