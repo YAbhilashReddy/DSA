@@ -231,3 +231,4 @@
 | 229 | [892A - Greed](./Codeforces/basic/892A%20-%20Greed) | [Codeforces](https://codeforces.com/problemset/problem/892/A) | basic | 11 Dec 2026 | 03:22 pm |
 | 230 | [45A - Codecraft III](./Codeforces/basic/45A%20-%20Codecraft%20III) | [Codeforces](https://codeforces.com/problemset/problem/45/A) | basic | 11 Dec 2026 | 03:48 pm |
 | 231 | [Replace Elements in an Array](./LeetCode/Medium/Replace%20Elements%20in%20an%20Array) | [LeetCode](https://leetcode.com/problems/replace-elements-in-an-array/) | Medium | 11 Dec 2026 | 03:49 pm |
+| 232 | [2000C - Numeric String Template](./Codeforces/basic/2000C%20-%20Numeric%20String%20Template) | [Codeforces](https://codeforces.com/problemset/problem/2000/C) | basic | 12 Dec 2026 | 06:15 am |

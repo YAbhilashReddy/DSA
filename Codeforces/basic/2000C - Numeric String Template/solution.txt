@@ -1,0 +1,52 @@
+#include<bits/stdc++.h>
+using namespace std;
+
+bool check(string s , vector<int> &arr) {
+    if(s.length() != arr.size()) return false;
+    
+    unordered_map<char,int> mp1 ;
+    unordered_map<int,char> mp2 ;
+
+    for(int i = 0 ; i < arr.size() ; i++) {
+        char ch = s[i];
+        int nu = arr[i];
+        
+        //checking char => num :
+        if(mp1.find(ch) != mp1.end()) {
+            if(mp1[ch] != nu) return false;
+        }
+        
+        //checking num => char :
+        if(mp2.find(nu) != mp2.end()) {
+            if(mp2[nu] != ch) return false;
+        }
+        
+        mp1[ch] = nu , mp2[nu] = ch;
+    }
+    return true;
+}
+
+void solve(){
+    int n;cin>>n;
+    vector<int> arr(n);
+    for(int i = 0 ; i < n ; i++) cin>>arr[i];
+    int m;cin>>m;
+    while(m--){
+        string s;cin>>s;
+        cout << (check(s , arr) ? "YES" : "NO") << '\n';
+    }
+}
+ 
+int main() {
+    ios_base::sync_with_stdio(false);  // Make cin/cout faster
+    cin.tie(NULL);                     // Don't unnecessarily flush cout
+    
+    int t = 1;
+    cin>>t;
+    
+    while(t--) {
+        solve();
+    }
+    
+  return 0;
+}
