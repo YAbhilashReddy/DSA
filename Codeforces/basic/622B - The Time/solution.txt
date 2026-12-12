@@ -1,0 +1,31 @@
+#include<bits/stdc++.h>
+using namespace std;
+
+void solve(){
+    string s;cin>>s;
+    int n;cin>>n;
+    if(!n) {cout << s << '\n'; return ;}
+    int hours = stoi(s.substr(0 , 2)) , minutes = stoi(s.substr(3,2));
+    int total = hours * 60 + minutes + n;
+    int anshours = total / 60 , ansmin = total % 60;
+    anshours %= 24;
+    string h = "0" , m = "0";
+    
+    if(anshours < 10) h.push_back((anshours + '0'));
+    else h = to_string(anshours);
+    
+    if(ansmin < 10) m.push_back((ansmin + '0'));
+    else m = to_string(ansmin);
+    
+    h.push_back(':');
+    cout << h + m << '\n';
+}
+ 
+int main() {
+    ios_base::sync_with_stdio(false);  // Make cin/cout faster
+    cin.tie(NULL);                     // Don't unnecessarily flush cout
+    
+    solve();
+    
+  return 0;
+}
