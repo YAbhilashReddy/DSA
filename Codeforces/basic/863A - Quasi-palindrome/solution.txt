@@ -1,0 +1,29 @@
+#include<bits/stdc++.h>
+using namespace std;
+
+void solve(){
+    string s;cin>>s;
+    int ch = 0 , f = 0;
+    for(char c:s) {
+        if(c != '0') ch = 1;
+        else if(!ch) f++;
+    }
+    string t = s.substr(f);
+    ch = 0;
+    for(int i = t.length()-1 ; i >= 0 ; i--) {
+        if(t[i] != '0') ch = 1;
+        else if(!ch) t.pop_back();
+    }
+    string T = t;
+    reverse(T.begin() , T.end());
+    cout << (T == t ? "YES" : "NO") << '\n';
+}
+ 
+int main() {
+    ios_base::sync_with_stdio(false);  // Make cin/cout faster
+    cin.tie(NULL);                     // Don't unnecessarily flush cout
+    
+    solve();
+    
+  return 0;
+}
