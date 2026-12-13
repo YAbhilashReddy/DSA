@@ -235,3 +235,4 @@
 | 233 | [622B - The Time](./Codeforces/basic/622B%20-%20The%20Time) | [Codeforces](https://codeforces.com/problemset/problem/622/B) | basic | 12 Dec 2026 | 06:37 am |
 | 234 | [863A - Quasi-palindrome](./Codeforces/basic/863A%20-%20Quasi-palindrome) | [Codeforces](https://codeforces.com/problemset/problem/863/A) | basic | 12 Dec 2026 | 07:16 am |
 | 235 | [C - Prepend and Append](./Codeforces/basic/C%20-%20Prepend%20and%20Append) | [Codeforces](https://codeforces.com/contest/1791/problem/C) | basic | 13 Dec 2026 | 05:41 am |
+| 236 | [E - Data Structures Fan](./Codeforces/basic/E%20-%20Data%20Structures%20Fan) | [Codeforces](https://codeforces.com/contest/1872/problem/E) | basic | 13 Dec 2026 | 05:49 am |

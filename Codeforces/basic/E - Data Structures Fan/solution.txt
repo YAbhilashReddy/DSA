@@ -1,0 +1,81 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+#define ll long long
+
+void solve() {
+
+    /*
+    --------------------------------
+    THOUGHTS
+    01000
+    00110
+    --------------------------------
+
+    Observations:
+    1. 
+
+    2.
+
+    3.
+
+    */
+
+    int n;
+    cin >> n;
+
+    vector<int> a(n);
+    for (int &x : a) {
+        cin >> x;
+    }
+    string s;
+    cin >> s;
+    vector<int> pref(n + 1, 0);
+    for(int i = 0; i<n; i++){
+        pref[i + 1] = pref[i] ^ a[i];
+    }
+    int x1 = 0, x0 = 0;
+    for(int i = 0; i<n; i++){
+        if(s[i] == '1'){
+            x1 ^= a[i];
+        }else{
+            x0 ^= a[i];
+        }
+    }
+    int q;
+    cin >> q;
+    while(q--){
+        int l;
+        cin >> l;
+        if(l == 1){
+            int x, y;
+            cin >> x >> y;
+            int xo = pref[y] ^ pref[x - 1];
+            x1 ^= xo;
+            x0 ^= xo;
+        }else{
+            int g;
+            cin >> g;
+            if(g == 1){
+                cout << x1 << " ";
+            }else{
+                cout << x0 << " ";
+            }
+        }
+    }
+    cout << endl;
+}
+
+int main() {
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+
+    int t;
+    cin >> t;
+
+    while (t--) {
+        solve();
+    }
+
+    return 0;
+}
