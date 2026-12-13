@@ -238,3 +238,4 @@
 | 236 | [E - Data Structures Fan](./Codeforces/basic/E%20-%20Data%20Structures%20Fan) | [Codeforces](https://codeforces.com/contest/1872/problem/E) | basic | 13 Dec 2026 | 05:49 am |
 | 237 | [E - Block Sequence](./Codeforces/basic/E%20-%20Block%20Sequence) | [Codeforces](https://codeforces.com/contest/1881/problem/E) | basic | 13 Dec 2026 | 05:49 am |
 | 238 | [G - ABBC or BACB](./Codeforces/basic/G%20-%20ABBC%20or%20BACB) | [Codeforces](https://codeforces.com/contest/1873/problem/G) | basic | 13 Dec 2026 | 05:49 am |
+| 239 | [B - Banana Boxes](./Codeforces/basic/B%20-%20Banana%20Boxes) | [Codeforces](https://codeforces.com/contest/2295/problem/B) | basic | 13 Dec 2026 | 06:00 am |
