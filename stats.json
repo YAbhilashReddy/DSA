@@ -1,11 +1,11 @@
 {
-  "totalSolved": 240,
+  "totalSolved": 241,
   "currentStreak": 24,
   "maxStreak": 24,
   "lastSyncDate": "2026-12-13",
-  "todayCount": 6,
+  "todayCount": 7,
   "difficultyCounts": {
-    "easy": 39,
+    "easy": 40,
     "medium": 20,
     "hard": 1,
     "basic": 180
@@ -250,7 +250,8 @@
     "Codeforces_E_-_Block_Sequence": true,
     "Codeforces_G_-_ABBC_or_BACB": true,
     "Codeforces_B_-_Banana_Boxes": true,
-    "Codeforces_C_-_Tedious_Problem": true
+    "Codeforces_C_-_Tedious_Problem": true,
+    "LeetCode_Replace_All_Digits_with_Characters": true
   },
   "activityHistory": {
     "2026-08-10": 2,
@@ -342,7 +343,7 @@
     "2026-12-10": 1,
     "2026-12-11": 4,
     "2026-12-12": 3,
-    "2026-12-13": 6
+    "2026-12-13": 7
   },
   "todayProblems": [
     "C - Prepend and Append",
@@ -350,6 +351,7 @@
     "E - Block Sequence",
     "G - ABBC or BACB",
     "B - Banana Boxes",
-    "C - Tedious Problem"
+    "C - Tedious Problem",
+    "Replace All Digits with Characters"
   ]
 }
