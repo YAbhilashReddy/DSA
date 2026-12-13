@@ -1,0 +1,83 @@
+#include <bits/stdc++.h>
+using namespace std;
+
+#define ll long long
+
+void solve() {
+
+    /*
+    --------------------------------
+    THOUGHTS
+    BAAAAA
+    CB
+    AAAAAB
+        BC
+
+
+    --------------------------------
+
+    Observations:
+    1. b followed by some a's (or) some a's followed by a b
+
+    2. the problem comes when the b segments are less than the no of a segments
+       AAAA BBB AAAA BBBBB AAAA BBBBB AAAA
+
+    3.
+
+
+    */
+
+    string s;
+    cin >> s;
+    int n = s.length();
+    bool f = 0;
+    int bseg = 0, aseg = 0, a = 0, b = 0;
+    vector<int> as;
+    for(int i = 0; i<n; i++){
+        int ch = s[i];
+        int st = i;
+        while(i + 1 < n && s[i + 1] == ch){
+            i++;
+        }
+        if(ch == 'A'){
+            aseg++;
+            a += i - st + 1;
+            as.push_back(i - st + 1);
+        }else{
+            bseg++;
+            b += (i - st + 1);
+            if(i - st + 1 >= 2){
+                f = 1;
+            }
+        }
+    }
+    if(bseg == 0){
+        cout << 0 << endl;
+        return;
+    }
+    if(aseg > bseg){
+        if(f){
+            cout << a << endl;
+        }else{
+            cout << a - *min_element(as.begin(), as.end()) << endl;
+        }
+    }else{
+        cout << a << endl;
+    }
+    
+
+}
+
+int main() {
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+
+    int t;
+    cin >> t;
+
+    while (t--) {
+        solve();
+    }
+
+    return 0;
+}
