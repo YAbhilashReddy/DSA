@@ -243,3 +243,4 @@
 | 241 | [Replace All Digits with Characters](./LeetCode/Easy/Replace%20All%20Digits%20with%20Characters) | [LeetCode](https://leetcode.com/problems/replace-all-digits-with-characters/) | Easy | 13 Dec 2026 | 06:28 am |
 | 242 | [501A - Contest](./Codeforces/basic/501A%20-%20Contest) | [Codeforces](https://codeforces.com/problemset/problem/501/A) | basic | 14 Dec 2026 | 01:28 pm |
 | 243 | [A - Sticky Key](./Codeforces/basic/A%20-%20Sticky%20Key) | [Codeforces](https://codeforces.com/contest/2293/problem/A) | basic | 16 Dec 2026 | 10:54 am |
+| 244 | [56A - Bar](./Codeforces/basic/56A%20-%20Bar) | [Codeforces](https://codeforces.com/problemset/problem/56/A) | basic | 16 Dec 2026 | 06:48 pm |

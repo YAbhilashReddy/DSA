@@ -1,0 +1,28 @@
+#include<bits/stdc++.h>
+using namespace std;
+
+void solve(){
+    unordered_set<string> st = {"ABSINTH", "BEER", "BRANDY", "CHAMPAGNE", "GIN", "RUM", "SAKE", "TEQUILA", "VODKA", "WHISKEY", "WINE"};
+    int n;cin>>n;
+    int count = 0;
+    while(n--) {
+        string s;cin>>s;
+        if(st.count(s)) count++;
+        else if(s[0] >= '0' && s[0] <= '9') {
+            int age = stoi(s);
+            if(age < 18) count++;
+        }
+    }
+    cout << count << '\n';
+}
+ 
+int main() {
+    // ABHILASH REDDY YANAGUNDE :
+    
+    ios_base::sync_with_stdio(false);  // Make cin/cout faster
+    cin.tie(NULL);                     // Don't unnecessarily flush cout
+    
+    solve();
+    
+  return 0;
+}
