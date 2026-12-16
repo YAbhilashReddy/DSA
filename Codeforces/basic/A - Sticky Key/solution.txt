@@ -1,0 +1,33 @@
+#include<bits/stdc++.h>
+using namespace std;
+
+void solve(){
+    int n;cin>>n;
+    string s;cin>>s;
+    string x = "";
+    int count = 0;
+    for(char c:s) {
+        if(x.empty() ||  x.back() == c) x.push_back(c);
+        else {
+            count += (x.length() >= 2 ? 1 : 0);
+            x = "";
+            x.push_back(c);
+        }
+    }                     
+    count += (x.length() >= 2 ? 1 : 0);
+    cout << count << '\n';
+}
+ 
+int main() {
+    ios_base::sync_with_stdio(false);  // Make cin/cout faster
+    cin.tie(NULL);                     // Don't unnecessarily flush cout
+    
+    int t = 1;
+    cin>>t;
+    
+    while(t--) {
+        solve();
+    }
+    
+  return 0;
+}
