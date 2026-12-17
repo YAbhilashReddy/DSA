@@ -1,12 +1,12 @@
 {
-  "totalSolved": 248,
+  "totalSolved": 249,
   "currentStreak": 2,
   "maxStreak": 25,
   "lastSyncDate": "2026-12-17",
-  "todayCount": 4,
+  "todayCount": 5,
   "difficultyCounts": {
     "easy": 40,
-    "medium": 20,
+    "medium": 21,
     "hard": 1,
     "basic": 187
   },
@@ -258,7 +258,8 @@
     "Codeforces_1931C_-_Make_Equal_Again": true,
     "Codeforces_A_-_We_Need_the_Zero": true,
     "Codeforces_B_-_Ancient_Civilization": true,
-    "Codeforces_A_-_Ancient_Civilization": true
+    "Codeforces_A_-_Ancient_Civilization": true,
+    "LeetCode_Daily_Temperatures": true
   },
   "activityHistory": {
     "2026-08-10": 2,
@@ -353,12 +354,13 @@
     "2026-12-13": 7,
     "2026-12-14": 1,
     "2026-12-16": 2,
-    "2026-12-17": 4
+    "2026-12-17": 5
   },
   "todayProblems": [
     "1931C - Make Equal Again",
     "A - We Need the Zero",
     "B - Ancient Civilization",
-    "A - Ancient Civilization"
+    "A - Ancient Civilization",
+    "Daily Temperatures"
   ]
 }
