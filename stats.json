@@ -1,14 +1,14 @@
 {
-  "totalSolved": 245,
+  "totalSolved": 246,
   "currentStreak": 2,
   "maxStreak": 25,
   "lastSyncDate": "2026-12-17",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 40,
     "medium": 20,
     "hard": 1,
-    "basic": 184
+    "basic": 185
   },
   "syncedProblems": {
     "LeetCode_Count_the_Digits_That_Divide_a_Number": true,
@@ -255,7 +255,8 @@
     "Codeforces_501A_-_Contest": true,
     "Codeforces_A_-_Sticky_Key": true,
     "Codeforces_56A_-_Bar": true,
-    "Codeforces_1931C_-_Make_Equal_Again": true
+    "Codeforces_1931C_-_Make_Equal_Again": true,
+    "Codeforces_A_-_We_Need_the_Zero": true
   },
   "activityHistory": {
     "2026-08-10": 2,
@@ -350,9 +351,10 @@
     "2026-12-13": 7,
     "2026-12-14": 1,
     "2026-12-16": 2,
-    "2026-12-17": 1
+    "2026-12-17": 2
   },
   "todayProblems": [
-    "1931C - Make Equal Again"
+    "1931C - Make Equal Again",
+    "A - We Need the Zero"
   ]
 }
