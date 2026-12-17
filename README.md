@@ -246,3 +246,4 @@
 | 244 | [56A - Bar](./Codeforces/basic/56A%20-%20Bar) | [Codeforces](https://codeforces.com/problemset/problem/56/A) | basic | 16 Dec 2026 | 06:48 pm |
 | 245 | [1931C - Make Equal Again](./Codeforces/basic/1931C%20-%20Make%20Equal%20Again) | [Codeforces](https://codeforces.com/problemset/problem/1931/C) | basic | 17 Dec 2026 | 02:30 pm |
 | 246 | [A - We Need the Zero](./Codeforces/basic/A%20-%20We%20Need%20the%20Zero) | [Codeforces](https://codeforces.com/group/vP4zGe21UV/contest/742000/problem/A) | basic | 17 Dec 2026 | 02:43 pm |
+| 247 | [B - Ancient Civilization](./Codeforces/basic/B%20-%20Ancient%20Civilization) | [Codeforces](https://codeforces.com/group/vP4zGe21UV/contest/742000/problem/B) | basic | 17 Dec 2026 | 03:51 pm |
