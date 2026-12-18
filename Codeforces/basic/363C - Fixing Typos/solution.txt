@@ -1,0 +1,50 @@
+#include<bits/stdc++.h>
+using namespace std;
+
+void solve(){
+    string s;cin>>s;
+    string S = "";
+    
+    // step 1 : Removing three identical letters together :   
+    for(char c:s) {
+        if(!S.empty() && S.length() > 1) {
+            int n = S.length();
+            if(c == S[n-1] && c == S[n-2]) continue;
+            else S.push_back(c);
+        } else S.push_back(c);
+    }
+    
+    // step 2 : Removing a couple of identical letters immediately followed by another couple of identical letters :
+    string ans = "" ;
+    bool prev = false;
+    for(int i = 0 ; i < S.length();) {
+        if(i + 1 >= S.length() || S[i] != S[i+1]) {
+            ans.push_back(S[i]);
+            prev = false;
+            i++;
+        }
+        else {
+            if(!prev) {
+                ans.push_back(S[i]);
+                ans.push_back(S[i]);
+                prev = true;
+            } else {
+                ans.push_back(S[i]);
+                prev = false;
+            }
+            i += 2;
+        }
+    }
+    cout << ans << '\n';
+}
+ 
+int main() {
+    // ABHILASH REDDY YANAGUNDE :
+    
+    ios_base::sync_with_stdio(false);  // Make cin/cout faster
+    cin.tie(NULL);                     // Don't unnecessarily flush cout
+    
+    solve();
+    
+  return 0;
+}
