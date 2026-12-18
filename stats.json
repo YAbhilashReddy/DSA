@@ -1,12 +1,12 @@
 {
-  "totalSolved": 251,
+  "totalSolved": 252,
   "currentStreak": 3,
   "maxStreak": 25,
   "lastSyncDate": "2026-12-18",
-  "todayCount": 2,
+  "todayCount": 3,
   "difficultyCounts": {
     "easy": 40,
-    "medium": 21,
+    "medium": 22,
     "hard": 1,
     "basic": 189
   },
@@ -261,7 +261,8 @@
     "Codeforces_A_-_Ancient_Civilization": true,
     "LeetCode_Daily_Temperatures": true,
     "Codeforces_363C_-_Fixing_Typos": true,
-    "Codeforces_36A_-_Extra-terrestrial_Intelligence": true
+    "Codeforces_36A_-_Extra-terrestrial_Intelligence": true,
+    "LeetCode_Count_Vowel_Strings_in_Ranges": true
   },
   "activityHistory": {
     "2026-08-10": 2,
@@ -357,10 +358,11 @@
     "2026-12-14": 1,
     "2026-12-16": 2,
     "2026-12-17": 5,
-    "2026-12-18": 2
+    "2026-12-18": 3
   },
   "todayProblems": [
     "363C - Fixing Typos",
-    "36A - Extra-terrestrial Intelligence"
+    "36A - Extra-terrestrial Intelligence",
+    "Count Vowel Strings in Ranges"
   ]
 }
