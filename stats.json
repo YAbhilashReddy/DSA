@@ -1,14 +1,14 @@
 {
-  "totalSolved": 250,
+  "totalSolved": 251,
   "currentStreak": 3,
   "maxStreak": 25,
   "lastSyncDate": "2026-12-18",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 40,
     "medium": 21,
     "hard": 1,
-    "basic": 188
+    "basic": 189
   },
   "syncedProblems": {
     "LeetCode_Count_the_Digits_That_Divide_a_Number": true,
@@ -260,7 +260,8 @@
     "Codeforces_B_-_Ancient_Civilization": true,
     "Codeforces_A_-_Ancient_Civilization": true,
     "LeetCode_Daily_Temperatures": true,
-    "Codeforces_363C_-_Fixing_Typos": true
+    "Codeforces_363C_-_Fixing_Typos": true,
+    "Codeforces_36A_-_Extra-terrestrial_Intelligence": true
   },
   "activityHistory": {
     "2026-08-10": 2,
@@ -356,9 +357,10 @@
     "2026-12-14": 1,
     "2026-12-16": 2,
     "2026-12-17": 5,
-    "2026-12-18": 1
+    "2026-12-18": 2
   },
   "todayProblems": [
-    "363C - Fixing Typos"
+    "363C - Fixing Typos",
+    "36A - Extra-terrestrial Intelligence"
   ]
 }

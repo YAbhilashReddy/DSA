@@ -250,3 +250,4 @@
 | 248 | [A - Ancient Civilization](./Codeforces/basic/A%20-%20Ancient%20Civilization) | [Codeforces](https://codeforces.com/contest/1625/problem/A) | basic | 17 Dec 2026 | 03:51 pm |
 | 249 | [Daily Temperatures](./LeetCode/Medium/Daily%20Temperatures) | [LeetCode](https://leetcode.com/problems/daily-temperatures/) | Medium | 17 Dec 2026 | 07:43 pm |
 | 250 | [363C - Fixing Typos](./Codeforces/basic/363C%20-%20Fixing%20Typos) | [Codeforces](https://codeforces.com/problemset/problem/363/C) | basic | 18 Dec 2026 | 03:15 pm |
+| 251 | [36A - Extra-terrestrial Intelligence](./Codeforces/basic/36A%20-%20Extra-terrestrial%20Intelligence) | [Codeforces](https://codeforces.com/problemset/problem/36/A) | basic | 18 Dec 2026 | 04:09 pm |
