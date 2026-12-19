@@ -253,3 +253,4 @@
 | 251 | [36A - Extra-terrestrial Intelligence](./Codeforces/basic/36A%20-%20Extra-terrestrial%20Intelligence) | [Codeforces](https://codeforces.com/problemset/problem/36/A) | basic | 18 Dec 2026 | 04:09 pm |
 | 252 | [Count Vowel Strings in Ranges](./LeetCode/Medium/Count%20Vowel%20Strings%20in%20Ranges) | [LeetCode](https://leetcode.com/problems/count-vowel-strings-in-ranges/) | Medium | 18 Dec 2026 | 11:16 pm |
 | 253 | [545D - Queue](./Codeforces/basic/545D%20-%20Queue) | [Codeforces](https://codeforces.com/problemset/problem/545/D) | basic | 19 Dec 2026 | 11:36 am |
+| 254 | [1625C - Road Optimization](./Codeforces/basic/1625C%20-%20Road%20Optimization) | [Codeforces](https://codeforces.com/problemset/problem/1625/C) | basic | 19 Dec 2026 | 11:36 am |

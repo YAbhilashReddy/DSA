@@ -1,14 +1,14 @@
 {
-  "totalSolved": 253,
+  "totalSolved": 254,
   "currentStreak": 4,
   "maxStreak": 25,
   "lastSyncDate": "2026-12-19",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 40,
     "medium": 22,
     "hard": 1,
-    "basic": 190
+    "basic": 191
   },
   "syncedProblems": {
     "LeetCode_Count_the_Digits_That_Divide_a_Number": true,
@@ -263,7 +263,8 @@
     "Codeforces_363C_-_Fixing_Typos": true,
     "Codeforces_36A_-_Extra-terrestrial_Intelligence": true,
     "LeetCode_Count_Vowel_Strings_in_Ranges": true,
-    "Codeforces_545D_-_Queue": true
+    "Codeforces_545D_-_Queue": true,
+    "Codeforces_1625C_-_Road_Optimization": true
   },
   "activityHistory": {
     "2026-08-10": 2,
@@ -360,9 +361,10 @@
     "2026-12-16": 2,
     "2026-12-17": 5,
     "2026-12-18": 3,
-    "2026-12-19": 1
+    "2026-12-19": 2
   },
   "todayProblems": [
-    "545D - Queue"
+    "545D - Queue",
+    "1625C - Road Optimization"
   ]
 }
