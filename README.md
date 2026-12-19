@@ -252,3 +252,4 @@
 | 250 | [363C - Fixing Typos](./Codeforces/basic/363C%20-%20Fixing%20Typos) | [Codeforces](https://codeforces.com/problemset/problem/363/C) | basic | 18 Dec 2026 | 03:15 pm |
 | 251 | [36A - Extra-terrestrial Intelligence](./Codeforces/basic/36A%20-%20Extra-terrestrial%20Intelligence) | [Codeforces](https://codeforces.com/problemset/problem/36/A) | basic | 18 Dec 2026 | 04:09 pm |
 | 252 | [Count Vowel Strings in Ranges](./LeetCode/Medium/Count%20Vowel%20Strings%20in%20Ranges) | [LeetCode](https://leetcode.com/problems/count-vowel-strings-in-ranges/) | Medium | 18 Dec 2026 | 11:16 pm |
+| 253 | [545D - Queue](./Codeforces/basic/545D%20-%20Queue) | [Codeforces](https://codeforces.com/problemset/problem/545/D) | basic | 19 Dec 2026 | 11:36 am |
