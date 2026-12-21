@@ -255,3 +255,4 @@
 | 253 | [545D - Queue](./Codeforces/basic/545D%20-%20Queue) | [Codeforces](https://codeforces.com/problemset/problem/545/D) | basic | 19 Dec 2026 | 11:36 am |
 | 254 | [1625C - Road Optimization](./Codeforces/basic/1625C%20-%20Road%20Optimization) | [Codeforces](https://codeforces.com/problemset/problem/1625/C) | basic | 19 Dec 2026 | 11:36 am |
 | 255 | [1567B - MEXor Mixup](./Codeforces/basic/1567B%20-%20MEXor%20Mixup) | [Codeforces](https://codeforces.com/problemset/problem/1567/B) | basic | 19 Dec 2026 | 03:49 pm |
+| 256 | [1742D - Coprime](./Codeforces/basic/1742D%20-%20Coprime) | [Codeforces](https://codeforces.com/problemset/problem/1742/D) | basic | 21 Dec 2026 | 02:57 pm |
