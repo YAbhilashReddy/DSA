@@ -257,3 +257,4 @@
 | 255 | [1567B - MEXor Mixup](./Codeforces/basic/1567B%20-%20MEXor%20Mixup) | [Codeforces](https://codeforces.com/problemset/problem/1567/B) | basic | 19 Dec 2026 | 03:49 pm |
 | 256 | [1742D - Coprime](./Codeforces/basic/1742D%20-%20Coprime) | [Codeforces](https://codeforces.com/problemset/problem/1742/D) | basic | 21 Dec 2026 | 02:57 pm |
 | 257 | [478A - Initial Bet](./Codeforces/basic/478A%20-%20Initial%20Bet) | [Codeforces](https://codeforces.com/problemset/problem/478/A) | basic | 22 Dec 2026 | 01:52 pm |
+| 258 | [300A - Array](./Codeforces/basic/300A%20-%20Array) | [Codeforces](https://codeforces.com/problemset/problem/300/A) | basic | 22 Dec 2026 | 02:51 pm |
