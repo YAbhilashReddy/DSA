@@ -1,14 +1,14 @@
 {
-  "totalSolved": 256,
-  "currentStreak": 1,
+  "totalSolved": 257,
+  "currentStreak": 2,
   "maxStreak": 25,
-  "lastSyncDate": "2026-12-21",
+  "lastSyncDate": "2026-12-22",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 40,
     "medium": 22,
     "hard": 1,
-    "basic": 193
+    "basic": 194
   },
   "syncedProblems": {
     "LeetCode_Count_the_Digits_That_Divide_a_Number": true,
@@ -266,7 +266,8 @@
     "Codeforces_545D_-_Queue": true,
     "Codeforces_1625C_-_Road_Optimization": true,
     "Codeforces_1567B_-_MEXor_Mixup": true,
-    "Codeforces_1742D_-_Coprime": true
+    "Codeforces_1742D_-_Coprime": true,
+    "Codeforces_478A_-_Initial_Bet": true
   },
   "activityHistory": {
     "2026-08-10": 2,
@@ -364,9 +365,10 @@
     "2026-12-17": 5,
     "2026-12-18": 3,
     "2026-12-19": 3,
-    "2026-12-21": 1
+    "2026-12-21": 1,
+    "2026-12-22": 1
   },
   "todayProblems": [
-    "1742D - Coprime"
+    "478A - Initial Bet"
   ]
 }
