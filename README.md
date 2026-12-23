@@ -260,3 +260,4 @@
 | 258 | [300A - Array](./Codeforces/basic/300A%20-%20Array) | [Codeforces](https://codeforces.com/problemset/problem/300/A) | basic | 22 Dec 2026 | 02:51 pm |
 | 259 | [Total Appeal of A String](./LeetCode/Hard/Total%20Appeal%20of%20A%20String) | [LeetCode](https://leetcode.com/problems/total-appeal-of-a-string/) | Hard | 23 Dec 2026 | 03:35 pm |
 | 260 | [Next Greater Element](./GeeksForGeeks/Medium/Next%20Greater%20Element) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/next-larger-element-1587115620/1?utm_source=chatgpt.com) | Medium | 23 Dec 2026 | 06:10 pm |
+| 261 | [Next Smaller Element](./GeeksForGeeks/Medium/Next%20Smaller%20Element) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/immediate-smaller-element1142/1?utm_source=chatgpt.com) | Medium | 23 Dec 2026 | 06:11 pm |
