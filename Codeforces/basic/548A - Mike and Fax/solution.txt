@@ -1,0 +1,36 @@
+#include<bits/stdc++.h>
+using namespace std;
+
+void solve(){
+    string s;cin>>s;
+    int n;cin>>n;
+    
+    if(s.length() % n != 0) {
+        cout << "NO\n";
+        return ;
+    }
+    
+    int len = s.length() / n;
+    
+    for(int i = 0 ; i < s.length() ; i += len) {  
+        string ori = s.substr(i , len);
+        string temp = ori;
+        reverse(temp.begin() , temp.end());
+        if(temp != ori) {
+            cout << "NO\n";
+            return ;
+        }
+    }
+    cout << "YES\n";
+}
+ 
+int main() {
+    // ABHILASH REDDY YANAGUNDE :
+    
+    ios_base::sync_with_stdio(false);  // Make cin/cout faster
+    cin.tie(NULL);                     // Don't unnecessarily flush cout
+    
+    solve();
+    
+  return 0;
+}

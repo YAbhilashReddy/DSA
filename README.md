@@ -263,3 +263,4 @@
 | 261 | [Next Smaller Element](./GeeksForGeeks/Medium/Next%20Smaller%20Element) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/immediate-smaller-element1142/1?utm_source=chatgpt.com) | Medium | 23 Dec 2026 | 06:11 pm |
 | 262 | [Previous Smaller Element](./GeeksForGeeks/Medium/Previous%20Smaller%20Element) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/previous-smaller-element/1?utm_source=chatgpt.com) | Medium | 23 Dec 2026 | 07:26 pm |
 | 263 | [Previous Greater Element](./GeeksForGeeks/Medium/Previous%20Greater%20Element) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/previous-greater-element/1?utm_source=chatgpt.com) | Medium | 23 Dec 2026 | 07:28 pm |
+| 264 | [548A - Mike and Fax](./Codeforces/basic/548A%20-%20Mike%20and%20Fax) | [Codeforces](https://codeforces.com/problemset/problem/548/A) | basic | 24 Dec 2026 | 06:32 pm |
