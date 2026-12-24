@@ -266,3 +266,4 @@
 | 264 | [548A - Mike and Fax](./Codeforces/basic/548A%20-%20Mike%20and%20Fax) | [Codeforces](https://codeforces.com/problemset/problem/548/A) | basic | 24 Dec 2026 | 06:32 pm |
 | 265 | [Bulb Switcher](./LeetCode/Medium/Bulb%20Switcher) | [LeetCode](https://leetcode.com/problems/bulb-switcher/) | Medium | 24 Dec 2026 | 07:11 pm |
 | 266 | [A - Quiet-Hour Alarm](./Codeforces/basic/A%20-%20Quiet-Hour%20Alarm) | [Codeforces](https://codeforces.com/contest/2305/problem/A) | basic | 24 Dec 2026 | 08:25 pm |
+| 267 | [B - Stable Wall](./Codeforces/basic/B%20-%20Stable%20Wall) | [Codeforces](https://codeforces.com/contest/2305/problem/B) | basic | 24 Dec 2026 | 09:00 pm |
