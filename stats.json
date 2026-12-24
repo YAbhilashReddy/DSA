@@ -1,12 +1,12 @@
 {
-  "totalSolved": 264,
+  "totalSolved": 265,
   "currentStreak": 4,
   "maxStreak": 25,
   "lastSyncDate": "2026-12-24",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 40,
-    "medium": 26,
+    "medium": 27,
     "hard": 2,
     "basic": 196
   },
@@ -274,7 +274,8 @@
     "GeeksForGeeks_Next_Smaller_Element": true,
     "GeeksForGeeks_Previous_Smaller_Element": true,
     "GeeksForGeeks_Previous_Greater_Element": true,
-    "Codeforces_548A_-_Mike_and_Fax": true
+    "Codeforces_548A_-_Mike_and_Fax": true,
+    "LeetCode_Bulb_Switcher": true
   },
   "activityHistory": {
     "2026-08-10": 2,
@@ -375,9 +376,10 @@
     "2026-12-21": 1,
     "2026-12-22": 2,
     "2026-12-23": 5,
-    "2026-12-24": 1
+    "2026-12-24": 2
   },
   "todayProblems": [
-    "548A - Mike and Fax"
+    "548A - Mike and Fax",
+    "Bulb Switcher"
   ]
 }
