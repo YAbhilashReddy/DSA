@@ -270,3 +270,4 @@
 | 268 | [2130B - Pathless](./Codeforces/basic/2130B%20-%20Pathless) | [Codeforces](https://codeforces.com/problemset/problem/2130/B) | basic | 25 Dec 2026 | 10:32 am |
 | 269 | [2111C - Equal Values](./Codeforces/basic/2111C%20-%20Equal%20Values) | [Codeforces](https://codeforces.com/problemset/problem/2111/C) | basic | 25 Dec 2026 | 11:19 am |
 | 270 | [A - Blue Candies Only](./Codeforces/basic/A%20-%20Blue%20Candies%20Only) | [Codeforces](https://codeforces.com/contest/2300/problem/A) | basic | 26 Dec 2026 | 08:36 pm |
+| 271 | [B - Fish Love Bottle](./Codeforces/basic/B%20-%20Fish%20Love%20Bottle) | [Codeforces](https://codeforces.com/contest/2300/problem/B) | basic | 26 Dec 2026 | 09:35 pm |

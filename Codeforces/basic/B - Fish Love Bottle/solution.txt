@@ -1,0 +1,47 @@
+#include<bits/stdc++.h>
+using namespace std;
+
+//if() => fish must give atleat l1 caps to cat & must keep one cap to discard :
+//else if() => fish give's fewer caps that cat minimum requirements (l2) :
+//else if() => fish give's  atleast as many caps to cats minimum :
+// else => both players have same  minimum caps :
+            // 01: compare how many turns each player can survive :
+
+void solve(){
+    long long n , m , l1 , r1 , l2 , r2;
+    cin >> n >> m >> l1 >> r1 >> l2 >> r2;
+    
+    string ans = "";
+    
+    if(n <= l1) {
+        ans = "Cat";
+    } else if(l1 < l2) {
+        ans = "Fish";
+    } else if(l1 > l2) {
+        ans = "Cat";
+    } else {
+        if(m < n - l1) {
+             ans = "Fish";
+        } else {
+             ans = "Cat";
+        }
+    }
+    
+    cout << ans << '\n';
+}
+ 
+int main() {
+    // ABHILASH REDDY YANAGUNDE :
+    
+    ios_base::sync_with_stdio(false);  // Make cin/cout faster
+    cin.tie(NULL);                     // Don't unnecessarily flush cout
+    
+    int t = 1;
+    cin>>t;
+    
+    while(t--) {
+        solve();
+    }
+    
+  return 0;
+} 
