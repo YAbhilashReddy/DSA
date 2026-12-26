@@ -1,14 +1,14 @@
 {
-  "totalSolved": 269,
-  "currentStreak": 5,
+  "totalSolved": 270,
+  "currentStreak": 6,
   "maxStreak": 25,
-  "lastSyncDate": "2026-12-25",
-  "todayCount": 2,
+  "lastSyncDate": "2026-12-26",
+  "todayCount": 1,
   "difficultyCounts": {
     "easy": 40,
     "medium": 27,
     "hard": 2,
-    "basic": 200
+    "basic": 201
   },
   "syncedProblems": {
     "LeetCode_Count_the_Digits_That_Divide_a_Number": true,
@@ -279,7 +279,8 @@
     "Codeforces_A_-_Quiet-Hour_Alarm": true,
     "Codeforces_B_-_Stable_Wall": true,
     "Codeforces_2130B_-_Pathless": true,
-    "Codeforces_2111C_-_Equal_Values": true
+    "Codeforces_2111C_-_Equal_Values": true,
+    "Codeforces_A_-_Blue_Candies_Only": true
   },
   "activityHistory": {
     "2026-08-10": 2,
@@ -381,10 +382,10 @@
     "2026-12-22": 2,
     "2026-12-23": 5,
     "2026-12-24": 4,
-    "2026-12-25": 2
+    "2026-12-25": 2,
+    "2026-12-26": 1
   },
   "todayProblems": [
-    "2130B - Pathless",
-    "2111C - Equal Values"
+    "A - Blue Candies Only"
   ]
 }

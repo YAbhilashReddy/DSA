@@ -269,3 +269,4 @@
 | 267 | [B - Stable Wall](./Codeforces/basic/B%20-%20Stable%20Wall) | [Codeforces](https://codeforces.com/contest/2305/problem/B) | basic | 24 Dec 2026 | 09:00 pm |
 | 268 | [2130B - Pathless](./Codeforces/basic/2130B%20-%20Pathless) | [Codeforces](https://codeforces.com/problemset/problem/2130/B) | basic | 25 Dec 2026 | 10:32 am |
 | 269 | [2111C - Equal Values](./Codeforces/basic/2111C%20-%20Equal%20Values) | [Codeforces](https://codeforces.com/problemset/problem/2111/C) | basic | 25 Dec 2026 | 11:19 am |
+| 270 | [A - Blue Candies Only](./Codeforces/basic/A%20-%20Blue%20Candies%20Only) | [Codeforces](https://codeforces.com/contest/2300/problem/A) | basic | 26 Dec 2026 | 08:36 pm |
