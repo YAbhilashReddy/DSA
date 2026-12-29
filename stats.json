@@ -1,11 +1,11 @@
 {
-  "totalSolved": 273,
+  "totalSolved": 274,
   "currentStreak": 2,
   "maxStreak": 25,
   "lastSyncDate": "2026-12-29",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
-    "easy": 41,
+    "easy": 42,
     "medium": 28,
     "hard": 2,
     "basic": 202
@@ -283,7 +283,8 @@
     "Codeforces_A_-_Blue_Candies_Only": true,
     "Codeforces_B_-_Fish_Love_Bottle": true,
     "LeetCode_Minimum_Lights_to_Illuminate_a_Road": true,
-    "GeeksForGeeks_Second_Largest": true
+    "GeeksForGeeks_Second_Largest": true,
+    "GeeksForGeeks_Missing_in_Array": true
   },
   "activityHistory": {
     "2026-08-10": 2,
@@ -388,9 +389,10 @@
     "2026-12-25": 2,
     "2026-12-26": 2,
     "2026-12-28": 1,
-    "2026-12-29": 1
+    "2026-12-29": 2
   },
   "todayProblems": [
-    "Second Largest"
+    "Second Largest",
+    "Missing in Array"
   ]
 }
