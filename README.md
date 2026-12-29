@@ -276,3 +276,4 @@
 | 274 | [Missing in Array](./GeeksForGeeks/Easy/Missing%20in%20Array) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/missing-number-in-array1416/1) | Easy | 29 Dec 2026 | 02:35 pm |
 | 275 | [Anagram](./GeeksForGeeks/Easy/Anagram) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/anagram-1587115620/1) | Easy | 29 Dec 2026 | 02:56 pm |
 | 276 | [GCD of Two](./GeeksForGeeks/Basic/GCD%20of%20Two) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/gcd-of-two-numbers3459/1) | Basic | 29 Dec 2026 | 03:01 pm |
+| 277 | [Frequency of Elements](./GeeksForGeeks/Easy/Frequency%20of%20Elements) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/frequency-of-elements--111353/1) | Easy | 29 Dec 2026 | 03:07 pm |

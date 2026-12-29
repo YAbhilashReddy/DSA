@@ -1,11 +1,11 @@
 {
-  "totalSolved": 276,
+  "totalSolved": 277,
   "currentStreak": 2,
   "maxStreak": 25,
   "lastSyncDate": "2026-12-29",
-  "todayCount": 4,
+  "todayCount": 5,
   "difficultyCounts": {
-    "easy": 43,
+    "easy": 44,
     "medium": 28,
     "hard": 2,
     "basic": 203
@@ -286,7 +286,8 @@
     "GeeksForGeeks_Second_Largest": true,
     "GeeksForGeeks_Missing_in_Array": true,
     "GeeksForGeeks_Anagram": true,
-    "GeeksForGeeks_GCD_of_Two": true
+    "GeeksForGeeks_GCD_of_Two": true,
+    "GeeksForGeeks_Frequency_of_Elements": true
   },
   "activityHistory": {
     "2026-08-10": 2,
@@ -391,12 +392,13 @@
     "2026-12-25": 2,
     "2026-12-26": 2,
     "2026-12-28": 1,
-    "2026-12-29": 4
+    "2026-12-29": 5
   },
   "todayProblems": [
     "Second Largest",
     "Missing in Array",
     "Anagram",
-    "GCD of Two"
+    "GCD of Two",
+    "Frequency of Elements"
   ]
 }
