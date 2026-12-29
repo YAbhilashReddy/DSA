@@ -272,3 +272,4 @@
 | 270 | [A - Blue Candies Only](./Codeforces/basic/A%20-%20Blue%20Candies%20Only) | [Codeforces](https://codeforces.com/contest/2300/problem/A) | basic | 26 Dec 2026 | 08:36 pm |
 | 271 | [B - Fish Love Bottle](./Codeforces/basic/B%20-%20Fish%20Love%20Bottle) | [Codeforces](https://codeforces.com/contest/2300/problem/B) | basic | 26 Dec 2026 | 09:35 pm |
 | 272 | [Minimum Lights to Illuminate a Road](./LeetCode/Medium/Minimum%20Lights%20to%20Illuminate%20a%20Road) | [LeetCode](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) | Medium | 28 Dec 2026 | 06:52 pm |
+| 273 | [Second Largest](./GeeksForGeeks/Easy/Second%20Largest) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/second-largest3735/1) | Easy | 29 Dec 2026 | 02:32 pm |
