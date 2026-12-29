@@ -277,3 +277,4 @@
 | 275 | [Anagram](./GeeksForGeeks/Easy/Anagram) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/anagram-1587115620/1) | Easy | 29 Dec 2026 | 02:56 pm |
 | 276 | [GCD of Two](./GeeksForGeeks/Basic/GCD%20of%20Two) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/gcd-of-two-numbers3459/1) | Basic | 29 Dec 2026 | 03:01 pm |
 | 277 | [Frequency of Elements](./GeeksForGeeks/Easy/Frequency%20of%20Elements) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/frequency-of-elements--111353/1) | Easy | 29 Dec 2026 | 03:07 pm |
+| 278 | [27A - Next Test](./Codeforces/basic/27A%20-%20Next%20Test) | [Codeforces](https://codeforces.com/problemset/problem/27/A) | basic | 29 Dec 2026 | 03:55 pm |
