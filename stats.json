@@ -1,14 +1,14 @@
 {
-  "totalSolved": 275,
+  "totalSolved": 276,
   "currentStreak": 2,
   "maxStreak": 25,
   "lastSyncDate": "2026-12-29",
-  "todayCount": 3,
+  "todayCount": 4,
   "difficultyCounts": {
     "easy": 43,
     "medium": 28,
     "hard": 2,
-    "basic": 202
+    "basic": 203
   },
   "syncedProblems": {
     "LeetCode_Count_the_Digits_That_Divide_a_Number": true,
@@ -285,7 +285,8 @@
     "LeetCode_Minimum_Lights_to_Illuminate_a_Road": true,
     "GeeksForGeeks_Second_Largest": true,
     "GeeksForGeeks_Missing_in_Array": true,
-    "GeeksForGeeks_Anagram": true
+    "GeeksForGeeks_Anagram": true,
+    "GeeksForGeeks_GCD_of_Two": true
   },
   "activityHistory": {
     "2026-08-10": 2,
@@ -390,11 +391,12 @@
     "2026-12-25": 2,
     "2026-12-26": 2,
     "2026-12-28": 1,
-    "2026-12-29": 3
+    "2026-12-29": 4
   },
   "todayProblems": [
     "Second Largest",
     "Missing in Array",
-    "Anagram"
+    "Anagram",
+    "GCD of Two"
   ]
 }
