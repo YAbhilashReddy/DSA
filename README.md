@@ -280,3 +280,4 @@
 | 278 | [27A - Next Test](./Codeforces/basic/27A%20-%20Next%20Test) | [Codeforces](https://codeforces.com/problemset/problem/27/A) | basic | 29 Dec 2026 | 03:55 pm |
 | 279 | [Kth Distinct String in an Array](./LeetCode/Easy/Kth%20Distinct%20String%20in%20an%20Array) | [LeetCode](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | Easy | 30 Dec 2026 | 09:39 am |
 | 280 | [Find Center of Star Graph](./LeetCode/Easy/Find%20Center%20of%20Star%20Graph) | [LeetCode](https://leetcode.com/problems/find-center-of-star-graph/) | Easy | 31 Dec 2026 | 09:36 am |
+| 281 | [1191B - Tokitsukaze and Mahjong](./Codeforces/basic/1191B%20-%20Tokitsukaze%20and%20Mahjong) | [Codeforces](https://codeforces.com/problemset/problem/1191/B) | basic | 31 Dec 2026 | 12:31 pm |
