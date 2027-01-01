@@ -283,3 +283,4 @@
 | 281 | [1191B - Tokitsukaze and Mahjong](./Codeforces/basic/1191B%20-%20Tokitsukaze%20and%20Mahjong) | [Codeforces](https://codeforces.com/problemset/problem/1191/B) | basic | 31 Dec 2026 | 12:31 pm |
 | 282 | [First Bad Version](./LeetCode/Easy/First%20Bad%20Version) | [LeetCode](https://leetcode.com/problems/first-bad-version/) | Easy | 01 Jan 2027 | 11:27 am |
 | 283 | [A - Deletion Game](./Codeforces/basic/A%20-%20Deletion%20Game) | [Codeforces](https://codeforces.com/contest/2301/problem/A) | basic | 01 Jan 2027 | 12:01 pm |
+| 284 | [B - Eating Contest](./Codeforces/basic/B%20-%20Eating%20Contest) | [Codeforces](https://codeforces.com/contest/2301/problem/B) | basic | 01 Jan 2027 | 12:57 pm |

@@ -1,0 +1,30 @@
+#include<bits/stdc++.h>
+using namespace std;
+
+void solve() {
+    int n , m , i , j;
+    cin >> n >> m >> i >> j;
+    
+    if(i == 1 || i == n || j == 1 || j == m) {
+        cout << "Alice\n";
+    } else {
+        long long slices = n * m ;
+       cout << (slices % 2 == 0 ? "Alice" : "Bob") << '\n';
+    }
+}
+
+int main() {
+    // ABHILASH REDDY YANAGUNDE :
+    
+    ios_base::sync_with_stdio(false);  // Make cin/cout faster
+    cin.tie(NULL);                     // Don't unnecessarily flush cout
+    
+    int t = 1;
+    cin >> t;
+    
+    while(t--) {
+        solve();
+    }
+    
+  return 0;
+}
