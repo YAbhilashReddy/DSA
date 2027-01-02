@@ -2,9 +2,8 @@ class Solution {
 public:
     int fib(int n) {
         //=> Tabulation [Space Optimal Tabulation] :
-        
-        if(n == 0) return 0;
-        if(n == 1) return 1;
+
+        if(n <= 1) return n;
 
         int pp = 0 , p = 1;
 
