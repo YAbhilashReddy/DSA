@@ -1,0 +1,58 @@
+#include<bits/stdc++.h>
+using namespace std;
+
+void solve() {
+    string a , b;
+    cin >> a >> b;
+    
+    int alen = a.length() , blen = b.length() , ans = alen + blen;
+    
+    if(a == b) {
+        cout << alen << '\n';
+        return ;
+    } 
+    
+    bool contains = false;
+    for(char c : b) {
+        if(a.find(c) != string :: npos) {
+            contains = true;
+            break;
+        }
+    }
+    
+    if(!contains) {
+        cout << ans << '\n';
+        return ;
+    }
+    
+    for(int i = 0  ; i < blen ; i++) {
+        int count = 0 , temp = i;
+        for(int j = 0 ; j < alen ; j++) {
+            if(temp < blen && a[j] == b[temp]) {
+                count++;
+                temp++;
+            }
+        }
+        ans = min(ans , alen + blen - count);
+    }
+    
+    cout << ans << '\n';
+}
+
+int main() {
+    // ABHILASH REDDY YANAGUNDE :
+    
+    ios_base::sync_with_stdio(false);  // Make cin/cout faster
+    cin.tie(NULL);                     // Don't unnecessarily flush cout
+    
+    int t = 1;
+    cin >> t;
+    
+    while(t--) {
+        
+        solve();
+        
+    }
+    
+  return 0;
+}
