@@ -1,0 +1,44 @@
+#include<bits/stdc++.h>
+using namespace std;
+
+void solve() {
+    int n;
+    cin >> n;
+    
+    unordered_map<string,int> freq;
+    for(int i = 1;  i <= n ; i++) {
+        string s;
+        cin >> s;
+        freq[s] = i;
+    }
+    
+    vector<pair<int,string>> pa;
+    for(auto [k , v] : freq) {
+        pa.push_back({v , k});
+    }
+    
+    sort(pa.rbegin() , pa.rend());
+    
+    for(int i = 0 ; i < pa.size() ; i++) {
+        string name = pa[i].second;
+        cout << name << '\n';
+    }
+    
+}
+
+int main() {
+    // ABHILASH REDDY YANAGUNDE :
+    
+    ios_base::sync_with_stdio(false);  // Make cin/cout faster
+    cin.tie(NULL);                     // Don't unnecessarily flush cout
+    
+    int t = 1;
+    
+    while(t--) {
+        
+        solve();
+        
+    }
+    
+  return 0;
+}

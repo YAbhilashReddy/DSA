@@ -285,3 +285,4 @@
 | 283 | [A - Deletion Game](./Codeforces/basic/A%20-%20Deletion%20Game) | [Codeforces](https://codeforces.com/contest/2301/problem/A) | basic | 01 Jan 2027 | 12:01 pm |
 | 284 | [B - Eating Contest](./Codeforces/basic/B%20-%20Eating%20Contest) | [Codeforces](https://codeforces.com/contest/2301/problem/B) | basic | 01 Jan 2027 | 12:57 pm |
 | 285 | [1989B - Substring and Subsequence](./Codeforces/basic/1989B%20-%20Substring%20and%20Subsequence) | [Codeforces](https://codeforces.com/problemset/problem/1989/B) | basic | 02 Jan 2027 | 11:24 am |
+| 286 | [637B - Chat Order](./Codeforces/basic/637B%20-%20Chat%20Order) | [Codeforces](https://codeforces.com/problemset/problem/637/B) | basic | 02 Jan 2027 | 12:58 pm |
